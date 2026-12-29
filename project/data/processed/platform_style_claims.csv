@@ -1,0 +1,3 @@
+channel,claimed_orders,claimed_revenue,rule
+Search,989,60406.27,"any click, 30 days"
+Social,1518,90053.16,"any click, 7 days, or view, 1 day"

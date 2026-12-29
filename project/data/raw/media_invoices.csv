@@ -1,0 +1,13 @@
+invoice_id,invoice_month,channel,amount_billed
+INV-202606-S,2026-06,paid_search,14000.0
+INV-202606-M,2026-06,paid_social,16000.0
+INV-202607-S,2026-07,paid_search,13700.0
+INV-202607-M,2026-07,paid_social,16300.0
+INV-202608-S,2026-08,paid_search,14600.0
+INV-202608-M,2026-08,paid_social,16900.0
+INV-202609-S,2026-09,paid_search,15900.0
+INV-202609-M,2026-09,paid_social,17900.0
+INV-202610-S,2026-10,paid_search,17500.0
+INV-202610-M,2026-10,paid_social,22500.0
+INV-202611-S,2026-11,paid_search,20000.0
+INV-202611-M,2026-11,paid_social,30000.0

@@ -1,0 +1,7 @@
+metric,value
+valid_orders,3400.0
+orders_with_tracked_click,3290.0
+tracked_share,0.9676
+last_click_matches_store,1.0
+orders_claimed_by_both,380.0
+revenue_claimed_by_both,23252.01

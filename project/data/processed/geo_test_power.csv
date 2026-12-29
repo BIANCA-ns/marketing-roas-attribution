@@ -1,0 +1,7 @@
+weeks,channel,placebo_sd,min_detectable_revenue,holdout_attributed_revenue,holdout_spend,min_detectable_incrementality,min_detectable_iroas,break_even_iroas
+4,Search,3963,11097,17036,7666,0.651,1.45,2.22
+4,Social,3963,11097,16016,9272,0.693,1.2,2.22
+6,Search,4956,13876,25554,11498,0.543,1.21,2.22
+6,Social,4956,13876,24025,13908,0.578,1.0,2.22
+8,Search,6350,17781,34072,15331,0.522,1.16,2.22
+8,Social,6350,17781,32033,18544,0.555,0.96,2.22

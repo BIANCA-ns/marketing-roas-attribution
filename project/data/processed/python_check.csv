@@ -1,0 +1,38 @@
+metric,cell,value,kind
+SRCH-BRAND spend,Campaigns!C5,4000.0,usd
+SRCH-BRAND attributed revenue,Campaigns!D5,18000.0,usd
+SRCH-BRAND margin after media,Campaigns!H5,4460.0,usd
+SRCH-BRAND CPA,Campaigns!J5,13.7931,usd
+SRCH-BRAND new-customer orders,Campaigns!K5,78.0,int
+SRCH-NONBRAND spend,Campaigns!C6,10000.0,usd
+SRCH-NONBRAND attributed revenue,Campaigns!D6,14500.0,usd
+SRCH-NONBRAND margin after media,Campaigns!H6,-3547.5,usd
+SRCH-NONBRAND CPA,Campaigns!J6,43.1034,usd
+SRCH-NONBRAND new-customer orders,Campaigns!K6,171.0,int
+SRCH-SHOPPING spend,Campaigns!C7,6000.0,usd
+SRCH-SHOPPING attributed revenue,Campaigns!D7,9500.0,usd
+SRCH-SHOPPING margin after media,Campaigns!H7,-2012.5,usd
+SRCH-SHOPPING CPA,Campaigns!J7,37.9747,usd
+SRCH-SHOPPING new-customer orders,Campaigns!K7,120.0,int
+SOC-PROSPECT spend,Campaigns!C9,14000.0,usd
+SOC-PROSPECT attributed revenue,Campaigns!D9,15400.0,usd
+SOC-PROSPECT margin after media,Campaigns!H9,-7070.0,usd
+SOC-PROSPECT CPA,Campaigns!J9,51.8519,usd
+SOC-PROSPECT new-customer orders,Campaigns!K9,232.0,int
+SOC-RETARGET spend,Campaigns!C10,6000.0,usd
+SOC-RETARGET attributed revenue,Campaigns!D10,19800.0,usd
+SOC-RETARGET margin after media,Campaigns!H10,2712.0,usd
+SOC-RETARGET CPA,Campaigns!J10,18.1818,usd
+SOC-RETARGET new-customer orders,Campaigns!K10,96.0,int
+SOC-HOLIDAY spend,Campaigns!C11,10000.0,usd
+SOC-HOLIDAY attributed revenue,Campaigns!D11,12800.0,usd
+SOC-HOLIDAY margin after media,Campaigns!H11,-4042.0,usd
+SOC-HOLIDAY CPA,Campaigns!J11,45.4545,usd
+SOC-HOLIDAY new-customer orders,Campaigns!K11,170.0,int
+"Company revenue, all sources",Customers!E10+Customers!F10,204000.0,usd
+paid_search 90-day repeat rate,Customers!D15,0.2403,ratio
+paid_search 90-day margin per new customer,Customers!G15,34.5696,usd
+paid_social 90-day repeat rate,Customers!D16,0.1778,ratio
+paid_social 90-day margin per new customer,Customers!G16,31.0615,usd
+Search revenue rebuilt from touchpoints,Campaigns!D8,42000.0,usd
+Social revenue rebuilt from touchpoints,Campaigns!D12,48000.0,usd

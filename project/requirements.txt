@@ -1,0 +1,5 @@
+numpy
+pandas
+openpyxl
+lxml
+tableauhyperapi==0.0.27579

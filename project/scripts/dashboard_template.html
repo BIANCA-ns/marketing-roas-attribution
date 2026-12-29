@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which ads pay for themselves?</title>
+<style>
+:root{--bg:#180c30;--card:#271745;--track:#3a2862;--lime:#c8f531;--grey:#9488b3;--soft:#cdc2e8;--violet:#a98bff;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg)}
+body{color:#fff;font-family:Arial,"Liberation Sans",Helvetica,sans-serif;min-height:100vh}
+main{max-width:1300px;margin:auto;padding:20px 34px 100px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;margin-bottom:18px}
+h1{font-size:30px;margin:0;line-height:1.15;text-wrap:balance}
+select{background:var(--track);color:#fff;border:0;border-radius:12px;padding:11px 14px;font:15px Arial,sans-serif;min-width:150px;cursor:pointer}
+.month{color:var(--soft);white-space:nowrap}[hidden]{display:none!important}
+.page{display:grid;gap:20px}.p0{grid-template-columns:296fr 650fr 246fr}.p1{grid-template-columns:520fr 420fr 252fr}.p2{grid-template-columns:760fr 452fr}
+.col{display:grid;gap:20px;align-content:space-between}
+.card{background:var(--card);border-radius:22px;overflow:hidden;min-width:0}.card svg{display:block;width:100%;height:auto}
+svg text{fill:#fff}svg .s{fill:var(--soft)}svg .d{fill:var(--bg)}svg .b{font-weight:700}.m{text-anchor:middle}.e{text-anchor:end}
+.mv{transition:all .55s cubic-bezier(.3,.8,.3,1)}
+[data-tip]{cursor:pointer;outline:none}[data-tip]:hover,[data-tip]:focus-visible{opacity:.82}[data-tip]:focus-visible .f{stroke:#fff;stroke-width:3}
+nav{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--track);border-radius:29px;padding:6px;display:flex;box-shadow:0 8px 30px #0008;z-index:2}
+nav button{display:flex;align-items:center;justify-content:center;gap:10px;width:142px;height:46px;border:0;border-radius:23px;background:none;color:#fff;font:15px Arial,sans-serif;cursor:pointer;transition:background .25s}
+nav button[aria-current=page]{background:var(--lime);color:var(--bg);font-weight:700}nav svg{width:22px;height:22px}
+button:focus-visible,select:focus-visible{outline:2px solid #fff;outline-offset:2px}
+footer{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;color:var(--soft);font-size:12px;margin-top:16px}
+#tip{position:fixed;background:#fff;color:#2b1a4d;font-size:14px;line-height:1.45;padding:9px 13px;border-radius:12px;pointer-events:none;opacity:0;transition:opacity .12s;white-space:pre-line;z-index:3;max-width:260px}
+@media(max-width:900px){main{padding:18px 14px 110px}h1{font-size:25px}.p0,.p1,.p2{grid-template-columns:minmax(0,1fr)}.col{gap:14px}.page{gap:14px}
+.card.n{width:100%;max-width:420px;margin:auto}.card.w{overflow-x:auto}.card.w svg{min-width:560px}nav button{width:104px;gap:7px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.mv,nav button{transition:none}}
+</style></head><body><main>
+<header><h1 id="title"></h1><select id="month" aria-label="Month"></select><span class="month" id="fixed">Nov 2026</span></header>
+<div id="pages"></div>
+<footer><span>Cedar Hollow Coffee Kits. Fictional company, synthetic data.</span><span id="note">Sales credited to the last click within 30 days</span></footer>
+</main><nav aria-label="Pages"></nav><div id="tip" role="status"></div>
+<script>
+const D=/*DATA*/;
+const $=s=>document.querySelector(s),BG="#180c30",CARD="#271745",TRACK="#3a2862",LIME="#c8f531",GREY="#9488b3",WHITE="#fff",VIOLET="#a98bff";
+const usd=v=>(v<0?"−$":"$")+Math.round(Math.abs(v)).toLocaleString("en-US"),two=v=>(Math.floor(v*100+.5+1e-6)/100).toFixed(2),cents=v=>"$"+two(v);
+const t=(x,y,s,z=14,c="",a="")=>`<text x="${x}" y="${y}" font-size="${z}" class="${c}" ${a}>${s}</text>`;
+const icon=(k,x,y,z,c,w=1.7)=>`<g transform="translate(${x-z/2},${y-z/2}) scale(${z/24})" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${D.icons[k]}</g>`;
+const rect=(x,y,w,h,r,f,a="")=>`<rect x="${x}" y="${y}" width="${Math.max(w,0)}" height="${Math.max(h,0)}" rx="${r}" fill="${f}" ${a}/>`;
+const tip=(s,b)=>`<g data-tip="${s}" tabindex="0" role="img" aria-label="${s.replace(/\n/g,". ")}">${b}</g>`;
+// each card keeps the coordinates of the 1300 x 760 design, so the drawing matches the Tableau page
+const card=(x,y,w,h,b,cls,label)=>`<section class="card ${cls}"><svg viewBox="${x} ${y} ${w} ${h}" role="group" aria-label="${label}">${b}</svg></section>`;
+const sum=(a,k)=>a.reduce((s,r)=>s+r[k],0),color=c=>c=="Search"?WHITE:VIOLET;
+
+function pageReturn(){
+  const R=2*Math.PI*92;let b=t(182,124,"Every $1 of ads brought back",16,"s m");
+  b+=`<circle cx="182" cy="252" r="92" fill="none" stroke="${TRACK}" stroke-width="24"/><circle id="ring" class="mv" cx="182" cy="252" r="92" fill="none" stroke="${LIME}" stroke-width="24" stroke-dasharray="0 ${R}" transform="rotate(-90 182 252)"/>`;
+  b+=t(182,264,"",50,"b m",'id="back"')+t(182,288,"in margin",14,"s m");
+  [["Sales credited",408,"v0"],["Margin on them",446,"v1"],["Spent on ads",484,"v2"]].forEach(([l,y,i])=>b+=t(62,y,l,15,"s")+t(302,y,"",17,"b e",`id="${i}"`));
+  b+=rect(62,507,240,2,1,TRACK)+t(62,548,"Left over",16,"b")+t(302,550,"",28,"b e",'id="v3"');
+  b+=t(62,596,"Search",14,"s")+t(302,596,"",15,"b e",'id="v4"')+t(62,624,"Social",14,"s")+t(302,624,"",15,"b e",'id="v5"');
+  const one=card(34,84,296,572,b,"n","Margin back per dollar of ads");
+  b=t(378,124,"Margin back for each $1, by campaign",16,"s")+'<g id="bars"></g>';
+  b+=`<line x1="372" x2="978" y1="480" y2="480" stroke="${WHITE}" stroke-width="1.5" stroke-dasharray="5 5"/>`+t(978,472,"Pays for itself: $1.00",13,"e");
+  const two_=card(350,84,650,572,b,"w","Margin back by campaign");
+  b=t(1046,124,"New customer at 90 days",15,"s");
+  D.payback.forEach((p,i)=>{const y=186+i*236,k=194/60,cost=p.spend/p.customers,m=p.margin/p.customers;
+    b+=t(1046,y,p.channel,20,"b")+t(1046,y+34,"Cost to win",13,"s")+t(1240,y+34,cents(cost),16,"b e")+rect(1046,y+46,cost*k,16,8,GREY);
+    b+=t(1046,y+94,"Margin earned",13,"s")+t(1240,y+94,cents(m),16,"b e")+rect(1046,y+106,m*k,16,8,LIME)+t(1046,y+156,`Still ${cents(cost-m)} short`,16,"b")});
+  return `<div class="page p0">${one}${two_}${card(1020,84,246,572,b,"n","New customer payback")}</div>`}
+function bars(){ // built once, then only sizes change, so the bars glide between months
+  $("#bars").innerHTML=D.campaigns.map((c,i)=>{const x=428+99*i,[a,...z]=c.split(" "),r=z.join(" ");
+    return `<g data-tip="" tabindex="0" role="img" id="c${i}">${rect(x-46,140,92,512,12,"transparent",'class="f"')}<circle class="mv ring" cx="${x}" cy="190" r="36" fill="${BG}" stroke-width="5"/>${icon(c,x,190,32,WHITE)}
+    <circle class="mv dot" cx="${x+27}" cy="216" r="12" stroke="${CARD}" stroke-width="3"/><path class="mark" fill="none" stroke="${BG}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    ${t(x,253,a,13.5,"b m")}${r?t(x,270,r,13.5,"b m"):""}<rect class="mv bar" x="${x-17}" y="612" width="34" height="0" rx="17"/>${t(x,602,"",18,"b m mv val")}${t(x,644,"",12,"s m roas")}</g>`}).join("")}
+function month(){
+  const q=D.monthly.filter(r=>r.month==$("#month").value),S=sum(q,"spend"),G=sum(q,"margin"),R=2*Math.PI*92,left=c=>{const z=q.filter(r=>r.channel==c);return sum(z,"margin")-sum(z,"spend")};
+  $("#ring").setAttribute("stroke-dasharray",`${R*G/S} ${R}`);$("#ring").style.strokeDasharray=`${R*G/S} ${R}`;$("#back").textContent=Math.round(100*G/S)+"¢";
+  [sum(q,"revenue"),G,-S,G-S,left("Search"),left("Social")].forEach((v,i)=>$("#v"+i).textContent=usd(v));
+  q.forEach(r=>{const i=D.campaigns.indexOf(r.campaign),g=$("#c"+i),x=428+99*i,on=r.spend>0,v=on?r.margin/r.spend:0,ok=on&&v>=1,c=on?(ok?LIME:GREY):TRACK,h=v*132;
+    g.querySelector(".ring").setAttribute("stroke",c);g.querySelector(".dot").setAttribute("fill",c);
+    g.querySelector(".mark").setAttribute("d",!on?`M${x+22} 216h10`:ok?`M${x+22} 216l3.5 4 6.5-8`:`M${x+23} 212l8 8M${x+31} 212l-8 8`);
+    g.querySelector(".mark").setAttribute("stroke",on?BG:WHITE);
+    const b=g.querySelector(".bar");b.setAttribute("fill",c);b.setAttribute("y",612-h);b.setAttribute("height",h);b.style.y=612-h+"px";b.style.height=h+"px";
+    const l=g.querySelector(".val");l.textContent=on?cents(v):"No ads";l.setAttribute("font-size",on?18:14);l.setAttribute("y",602-h);
+    g.querySelector(".roas").textContent=on?`ROAS ${two(r.revenue/r.spend)}x`:"";
+    const s=on?`${r.campaign}\n${cents(v)} margin back per $1\n${usd(r.spend)} spent, ${usd(r.revenue)} in sales`:`${r.campaign}\nNo ads this month`;g.dataset.tip=s;g.setAttribute("aria-label",s.replace(/\n/g,". "))})}
+function pageCredit(){
+  let b=t(62,124,"Change the rule and the lead disappears",16,"s")+t(62,146,"Sales credited per $1 of ads (ROAS)",13,"s");
+  const xs=[130,294,458],sy=v=>560-(v-1.5)/.7*350,rules=["Last click, 30 days","Linear, 30 days","First click, 30 days"],names=[["Last click","gets it all"],["Shared","equally"],["First click","gets it all"]];
+  xs.forEach((x,i)=>b+=rect(x-1,180,2,404,1,TRACK)+t(x,612,names[i][0],15,"b m")+t(x,632,names[i][1],13,"s m"));
+  for(const [c,up] of [["Search",1],["Social",0]]){const v=rules.map(r=>{const q=D.rules.find(z=>z.credit_rule==r&&z.channel==c);return q.credited_revenue/q.spend}),k=color(c);
+    b+=`<polyline points="${v.map((z,i)=>xs[i]+","+sy(z)).join(" ")}" fill="none" stroke="${k}" stroke-width="5" stroke-linejoin="round"/>`;
+    v.forEach((z,i)=>b+=tip(`${c}, ${names[i][0].toLowerCase()}\n$${two(z)} in sales per $1 of ads`,`<circle cx="${xs[i]}" cy="${sy(z)}" r="22" fill="transparent"/><circle class="f" cx="${xs[i]}" cy="${sy(z)}" r="9" fill="${k}" stroke="${CARD}" stroke-width="3"/>`+t(xs[i],sy(z)+((i<2)==!!up?-18:31),two(z)+"x",17,"b m",`style="fill:${k}"`)));
+    b+=t(112,sy(v[0])+5,c,15,"b e",`style="fill:${k}"`)}
+  const one=card(34,84,520,572,b,"n","ROAS under three credit rules");
+  b=t(602,124,"Who opens the door, who closes the sale",16,"s")+t(602,146,"Credit gained or lost under first click",13,"s");
+  const zero=796,k=98/Math.max(...D.shift.map(r=>Math.abs(r.move)));
+  D.shift.forEach((r,i)=>{const y=200+78*i,g=r.move>0?1:-1,w=Math.abs(r.move)*k,e=zero+g*w,s=(g>0?"+$":"−$")+(Math.abs(r.move)/1000).toFixed(1)+"K";
+    b+=tip(`${r.campaign}\n${s} when the first click gets the credit`,rect(602,y-26,364,52,12,"transparent",'class="f"')+t(zero-g*14,y+5,r.campaign,14,g>0?"e":"")+rect(g>0?zero:e,y-13,w,26,Math.min(13,w/2),color(r.channel))+t(e+g*10,y+5,s,15,"b"+(g>0?"":" e")))});
+  b+=rect(795,172,2,446,1,GREY)+`<circle cx="610" cy="638" r="6" fill="#fff"/>`+t(622,643,"Search",13)+`<circle cx="686" cy="638" r="6" fill="${VIOLET}"/>`+t(698,643,"Social",13);
+  const two_=card(574,84,420,572,b,"n","Credit gained or lost");
+  const S=D.claims.Search,C=D.claims.Social,T=S+C,real=D.counted,u=330/T,B=566;
+  b=t(1040,124,"If each platform",16,"s")+t(1040,146,"graded itself",16,"s");
+  b+=tip(`Social claims ${usd(C)}`,rect(1044,B-C*u,82,C*u,0,VIOLET,'class="f"')+t(1085,B-C*u/2+5,"Social",14,"b d m"))+tip(`Search claims ${usd(S)}`,rect(1044,B-T*u-4,82,S*u,0,WHITE,'class="f"')+t(1085,B-C*u-S*u/2+1,"Search",14,"b d m"));
+  b+=tip(`Each sale counted once\n${usd(real)}`,rect(1154,B-real*u,82,real*u,0,LIME,'class="f"'));
+  b+=t(1085,B-T*u-16,`$${Math.round(T/1000)}K`,22,"b m")+t(1195,B-real*u-12,`$${Math.round(real/1000)}K`,22,"b m")+t(1085,592,"They claim",14,"s m")+t(1195,592,"Counted once",14,"s m")+t(1140,632,Math.round(T/real*100-100)+"% too much",18,"b m");
+  return `<div class="page p1">${one}${two_}${card(1014,84,252,572,b,"n","Platform claims against sales counted once")}</div>`}
+function pageTest(){
+  const off=D.states.filter(s=>s.off).length,on=D.states.length-off;let b=t(62,124,"Turn Social ads off in half the states, then compare",16,"s");
+  D.states.forEach(s=>{const x=92+59*s.col,y=150+56*s.row;b+=tip(`${s.state}\n${s.off?"Ads off":"Ads on"}`,(s.off?rect(x+1,y+1,50,47,10,BG,`stroke="${GREY}" stroke-width="2" class="f"`):rect(x,y,52,49,11,VIOLET,'class="f"'))+t(x+26,y+30,s.state,15,"b m "+(s.off?"s":"d")))});
+  b+=rect(92,618,20,18,5,VIOLET)+t(120,632,`Ads on: ${on} states`,14)+rect(271,619,18,16,4,BG,`stroke="${GREY}" stroke-width="2"`)+t(298,632,`Ads off: ${off} states`,14);
+  const one=card(34,84,760,572,b,"w","States with ads on and off");
+  b=t(842,124,"8 weeks",26,"b")+t(1238,122,"Jan 11 to Mar 7, 2027",15,"s e");for(let i=0;i<8;i++)b+=rect(842+50*i,150,44,44,11,LIME)+t(864+50*i,178,i+1,16,"b d m");
+  b+=t(842,232,"Measure all store sales, by state",14,"s");const c1=card(814,84,452,176,b,"","Test length");
+  const X=v=>842+v/4.4*396,lo=D.cut,hi=D.scale;b=t(842,320,"Agree on the answer before the test",16,"s")+t(842,342,"Extra sales caused by each $1 of ads",13,"s");
+  [[0,lo,GREY,"Cut","d"],[lo,hi,TRACK,"Keep testing",""],[hi,4.4,LIME,"Spend more","d"]].forEach(([p,q,c,l,k])=>b+=rect(X(p)+2,380,X(q)-X(p)-4,52,12,c)+t((X(p)+X(q))/2,412,l,15,"b m "+k));
+  b+=t(X(lo),458,cents(lo),16,"b m")+t(X(hi),458,cents(hi),16,"b m")+`<path d="M${X(D.even)} 378l-7-10h14z" fill="#fff"/>`+t(X(D.even),362,"Break-even "+cents(D.even),13,"m");const c2=card(814,280,452,210,b,"","Decision rule");
+  b=t(842,548,"In January",16,"s");[["Holiday Gift Video","Let holiday","ads end"],["Non-Brand Search","Keep Search","as it is"],["Test","Test Social","first"]].forEach(([k,p,q],i)=>{const x=860+141*i;b+=`<circle cx="${x}" cy="600" r="21" fill="${TRACK}"/>`+icon(k,x,600,22,LIME,2)+t(x+28,596,p,13,"b")+t(x+28,613,q,13,"b")});
+  return `<div class="page p2">${one}<div class="col">${c1}${c2}${card(814,510,452,146,b,"","Next steps in January")}</div></div>`}
+
+const PAGES=[["Return","Which ads pay for themselves?",pageReturn],["Credit","Who really made the sale?",pageCredit],["Test","How do we find out for real?",pageTest]];
+$("#pages").innerHTML=PAGES.map(p=>`<div hidden>${p[2]()}</div>`).join("");bars();
+$("nav").innerHTML=PAGES.map(p=>`<button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${D.icons[p[0]]}</svg>${p[0]}</button>`).join("");
+$("#month").innerHTML=D.months.map(m=>`<option>${m}</option>`).join("");$("#month").value=D.months.at(-1);$("#month").onchange=month;month();
+function go(i){[...$("#pages").children].forEach((e,j)=>e.hidden=j!=i);document.querySelectorAll("nav button").forEach((e,j)=>j==i?e.setAttribute("aria-current","page"):e.removeAttribute("aria-current"));
+  $("#title").textContent=PAGES[i][1];$("#month").hidden=i!=0;$("#fixed").hidden=i!=1;$("#note").hidden=i!=0;hide();scrollTo(0,0)}
+document.querySelectorAll("nav button").forEach((e,i)=>e.onclick=()=>go(i));
+const T=$("#tip"),hide=()=>T.style.opacity=0,show=(e,x,y)=>{T.textContent=e.dataset.tip;const w=T.offsetWidth,h=T.offsetHeight;T.style.left=Math.max(8,Math.min(x+14,innerWidth-w-8))+"px";T.style.top=(y-h-14<8?y+18:y-h-14)+"px";T.style.opacity=1};
+document.addEventListener("pointermove",e=>{const g=e.target.closest?.("[data-tip]");g?show(g,e.clientX,e.clientY):hide()});
+document.addEventListener("focusin",e=>{if(e.target.matches?.("[data-tip]:focus-visible")){const r=e.target.getBoundingClientRect();show(e.target,r.x+r.width/2,r.y)}});document.addEventListener("focusout",hide);
+go(0);
+</script></body></html>

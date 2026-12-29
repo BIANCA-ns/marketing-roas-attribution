@@ -1,0 +1,25 @@
+channel,campaign,spend,credit_rule,credited_revenue
+Social,Holiday Gift Video,10000.0,"Last click, 30 days",12800.0
+Social,Prospecting,14000.0,"Last click, 30 days",15400.0
+Social,Retargeting,6000.0,"Last click, 30 days",19800.0
+Search,Brand Search,4000.0,"Last click, 30 days",18000.0
+Search,Non-Brand Search,10000.0,"Last click, 30 days",14500.0
+Search,Shopping Ads,6000.0,"Last click, 30 days",9500.0
+Social,Holiday Gift Video,10000.0,"Last click, 7 days",11801.73
+Social,Prospecting,14000.0,"Last click, 7 days",13534.53
+Social,Retargeting,6000.0,"Last click, 7 days",18082.1
+Search,Brand Search,4000.0,"Last click, 7 days",16853.09
+Search,Non-Brand Search,10000.0,"Last click, 7 days",12222.65
+Search,Shopping Ads,6000.0,"Last click, 7 days",8365.01
+Social,Holiday Gift Video,10000.0,"Linear, 30 days",18098.56
+Social,Prospecting,14000.0,"Linear, 30 days",23436.34
+Social,Retargeting,6000.0,"Linear, 30 days",12871.4
+Search,Brand Search,4000.0,"Linear, 30 days",13834.51
+Search,Non-Brand Search,10000.0,"Linear, 30 days",18152.0
+Search,Shopping Ads,6000.0,"Linear, 30 days",8618.68
+Social,Holiday Gift Video,10000.0,"First click, 30 days",21461.76
+Social,Prospecting,14000.0,"First click, 30 days",29527.18
+Social,Retargeting,6000.0,"First click, 30 days",8604.5
+Search,Brand Search,4000.0,"First click, 30 days",11815.48
+Search,Non-Brand Search,10000.0,"First click, 30 days",20213.28
+Search,Shopping Ads,6000.0,"First click, 30 days",7315.94

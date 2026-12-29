@@ -1,0 +1,960 @@
+date,channel,campaign_id,campaign_name,spend,impressions,clicks
+2026-06-01,paid_social,SOC-PROSPECT,Prospecting,443.15,37706,398
+2026-06-01,paid_social,SOC-RETARGET,Retargeting,148.83,10014,164
+2026-06-01,paid_search,SRCH-BRAND,Brand Search,113.62,1121,132
+2026-06-01,paid_search,SRCH-NONBRAND,Non-Brand Search,265.32,4144,134
+2026-06-01,paid_search,SRCH-SHOPPING,Shopping Ads,147.59,12603,144
+2026-06-02,paid_social,SOC-PROSPECT,Prospecting,453.81,43064,431
+2026-06-02,paid_social,SOC-RETARGET,Retargeting,148.03,7265,126
+2026-06-02,paid_search,SRCH-BRAND,Brand Search,91.66,881,104
+2026-06-02,paid_search,SRCH-NONBRAND,Non-Brand Search,244.12,3048,106
+2026-06-02,paid_search,SRCH-SHOPPING,Shopping Ads,132.3,11689,151
+2026-06-03,paid_social,SOC-PROSPECT,Prospecting,416.73,41225,405
+2026-06-03,paid_social,SOC-RETARGET,Retargeting,123.0,7634,111
+2026-06-03,paid_search,SRCH-BRAND,Brand Search,93.87,682,93
+2026-06-03,paid_search,SRCH-NONBRAND,Non-Brand Search,223.21,3250,113
+2026-06-03,paid_search,SRCH-SHOPPING,Shopping Ads,145.21,12964,150
+2026-06-04,paid_social,SOC-PROSPECT,Prospecting,394.44,38848,360
+2026-06-04,paid_social,SOC-RETARGET,Retargeting,138.57,9766,143
+2026-06-04,paid_search,SRCH-BRAND,Brand Search,99.02,1254,126
+2026-06-04,paid_search,SRCH-NONBRAND,Non-Brand Search,203.11,2843,99
+2026-06-04,paid_search,SRCH-SHOPPING,Shopping Ads,145.47,11042,125
+2026-06-05,paid_social,SOC-PROSPECT,Prospecting,385.95,30966,339
+2026-06-05,paid_social,SOC-RETARGET,Retargeting,124.69,7995,133
+2026-06-05,paid_search,SRCH-BRAND,Brand Search,94.02,863,109
+2026-06-05,paid_search,SRCH-NONBRAND,Non-Brand Search,242.08,3483,115
+2026-06-05,paid_search,SRCH-SHOPPING,Shopping Ads,143.06,12873,149
+2026-06-06,paid_social,SOC-PROSPECT,Prospecting,346.31,33965,331
+2026-06-06,paid_social,SOC-RETARGET,Retargeting,116.76,7995,124
+2026-06-06,paid_search,SRCH-BRAND,Brand Search,93.58,452,61
+2026-06-06,paid_search,SRCH-NONBRAND,Non-Brand Search,192.51,2750,92
+2026-06-06,paid_search,SRCH-SHOPPING,Shopping Ads,125.38,13716,136
+2026-06-07,paid_social,SOC-PROSPECT,Prospecting,384.67,33981,349
+2026-06-07,paid_social,SOC-RETARGET,Retargeting,134.4,7695,127
+2026-06-07,paid_search,SRCH-BRAND,Brand Search,94.74,844,102
+2026-06-07,paid_search,SRCH-NONBRAND,Non-Brand Search,243.27,3239,104
+2026-06-07,paid_search,SRCH-SHOPPING,Shopping Ads,123.98,11914,125
+2026-06-08,paid_social,SOC-PROSPECT,Prospecting,431.65,36621,386
+2026-06-08,paid_social,SOC-RETARGET,Retargeting,145.32,9606,151
+2026-06-08,paid_search,SRCH-BRAND,Brand Search,100.11,961,107
+2026-06-08,paid_search,SRCH-NONBRAND,Non-Brand Search,245.13,3832,122
+2026-06-08,paid_search,SRCH-SHOPPING,Shopping Ads,144.54,15966,164
+2026-06-09,paid_social,SOC-PROSPECT,Prospecting,425.8,37307,362
+2026-06-09,paid_social,SOC-RETARGET,Retargeting,129.13,7509,124
+2026-06-09,paid_search,SRCH-BRAND,Brand Search,97.42,1005,125
+2026-06-09,paid_search,SRCH-NONBRAND,Non-Brand Search,248.04,3574,119
+2026-06-09,paid_search,SRCH-SHOPPING,Shopping Ads,135.77,14337,159
+2026-06-10,paid_social,SOC-PROSPECT,Prospecting,369.89,34624,343
+2026-06-10,paid_social,SOC-RETARGET,Retargeting,126.59,8840,126
+2026-06-10,paid_search,SRCH-BRAND,Brand Search,90.92,779,96
+2026-06-10,paid_search,SRCH-NONBRAND,Non-Brand Search,244.1,2961,98
+2026-06-10,paid_search,SRCH-SHOPPING,Shopping Ads,142.11,13464,141
+2026-06-11,paid_social,SOC-PROSPECT,Prospecting,410.42,36104,339
+2026-06-11,paid_social,SOC-RETARGET,Retargeting,147.94,8074,128
+2026-06-11,paid_search,SRCH-BRAND,Brand Search,100.9,907,111
+2026-06-11,paid_search,SRCH-NONBRAND,Non-Brand Search,225.36,3835,121
+2026-06-11,paid_search,SRCH-SHOPPING,Shopping Ads,144.57,14964,165
+2026-06-12,paid_social,SOC-PROSPECT,Prospecting,362.09,33221,335
+2026-06-12,paid_social,SOC-RETARGET,Retargeting,125.68,7081,125
+2026-06-12,paid_search,SRCH-BRAND,Brand Search,94.99,901,108
+2026-06-12,paid_search,SRCH-NONBRAND,Non-Brand Search,193.24,2294,87
+2026-06-12,paid_search,SRCH-SHOPPING,Shopping Ads,128.29,15074,149
+2026-06-13,paid_social,SOC-PROSPECT,Prospecting,360.73,30094,344
+2026-06-13,paid_social,SOC-RETARGET,Retargeting,115.71,7056,115
+2026-06-13,paid_search,SRCH-BRAND,Brand Search,78.98,670,85
+2026-06-13,paid_search,SRCH-NONBRAND,Non-Brand Search,184.2,2632,84
+2026-06-13,paid_search,SRCH-SHOPPING,Shopping Ads,126.98,11707,126
+2026-06-14,paid_social,SOC-PROSPECT,Prospecting,392.57,38287,374
+2026-06-14,paid_social,SOC-RETARGET,Retargeting,124.41,8300,139
+2026-06-14,paid_search,SRCH-BRAND,Brand Search,99.33,728,87
+2026-06-14,paid_search,SRCH-NONBRAND,Non-Brand Search,251.83,3280,116
+2026-06-14,paid_search,SRCH-SHOPPING,Shopping Ads,137.57,14326,135
+2026-06-15,paid_social,SOC-PROSPECT,Prospecting,469.37,43202,416
+2026-06-15,paid_social,SOC-RETARGET,Retargeting,134.23,9448,135
+2026-06-15,paid_search,SRCH-BRAND,Brand Search,92.07,774,96
+2026-06-15,paid_search,SRCH-NONBRAND,Non-Brand Search,265.71,3413,111
+2026-06-15,paid_search,SRCH-SHOPPING,Shopping Ads,164.02,13365,160
+2026-06-16,paid_social,SOC-PROSPECT,Prospecting,386.33,35718,349
+2026-06-16,paid_social,SOC-RETARGET,Retargeting,145.25,7986,131
+2026-06-16,paid_search,SRCH-BRAND,Brand Search,86.66,760,90
+2026-06-16,paid_search,SRCH-NONBRAND,Non-Brand Search,245.23,3574,122
+2026-06-16,paid_search,SRCH-SHOPPING,Shopping Ads,129.04,13309,143
+2026-06-17,paid_social,SOC-PROSPECT,Prospecting,395.03,33763,340
+2026-06-17,paid_social,SOC-RETARGET,Retargeting,133.63,8564,137
+2026-06-17,paid_search,SRCH-BRAND,Brand Search,98.55,1037,107
+2026-06-17,paid_search,SRCH-NONBRAND,Non-Brand Search,268.99,4153,118
+2026-06-17,paid_search,SRCH-SHOPPING,Shopping Ads,144.3,14111,151
+2026-06-18,paid_social,SOC-PROSPECT,Prospecting,371.55,35048,349
+2026-06-18,paid_social,SOC-RETARGET,Retargeting,125.3,9353,142
+2026-06-18,paid_search,SRCH-BRAND,Brand Search,98.7,782,100
+2026-06-18,paid_search,SRCH-NONBRAND,Non-Brand Search,236.74,3540,116
+2026-06-18,paid_search,SRCH-SHOPPING,Shopping Ads,132.91,10077,120
+2026-06-19,paid_social,SOC-PROSPECT,Prospecting,385.75,35570,347
+2026-06-19,paid_social,SOC-RETARGET,Retargeting,125.47,7545,124
+2026-06-19,paid_search,SRCH-BRAND,Brand Search,103.38,976,121
+2026-06-19,paid_search,SRCH-NONBRAND,Non-Brand Search,223.28,3020,101
+2026-06-19,paid_search,SRCH-SHOPPING,Shopping Ads,130.25,11628,133
+2026-06-20,paid_social,SOC-PROSPECT,Prospecting,359.96,33474,336
+2026-06-20,paid_social,SOC-RETARGET,Retargeting,119.08,7637,127
+2026-06-20,paid_search,SRCH-BRAND,Brand Search,82.88,664,88
+2026-06-20,paid_search,SRCH-NONBRAND,Non-Brand Search,195.98,3252,106
+2026-06-20,paid_search,SRCH-SHOPPING,Shopping Ads,126.15,11872,138
+2026-06-21,paid_social,SOC-PROSPECT,Prospecting,388.61,38321,394
+2026-06-21,paid_social,SOC-RETARGET,Retargeting,128.26,8638,145
+2026-06-21,paid_search,SRCH-BRAND,Brand Search,95.52,823,105
+2026-06-21,paid_search,SRCH-NONBRAND,Non-Brand Search,223.29,3124,108
+2026-06-21,paid_search,SRCH-SHOPPING,Shopping Ads,125.96,12365,136
+2026-06-22,paid_social,SOC-PROSPECT,Prospecting,441.1,40979,432
+2026-06-22,paid_social,SOC-RETARGET,Retargeting,155.67,9465,159
+2026-06-22,paid_search,SRCH-BRAND,Brand Search,125.88,1275,162
+2026-06-22,paid_search,SRCH-NONBRAND,Non-Brand Search,262.64,3224,117
+2026-06-22,paid_search,SRCH-SHOPPING,Shopping Ads,137.33,12160,141
+2026-06-23,paid_social,SOC-PROSPECT,Prospecting,434.77,41497,407
+2026-06-23,paid_social,SOC-RETARGET,Retargeting,138.22,6591,108
+2026-06-23,paid_search,SRCH-BRAND,Brand Search,102.64,1023,116
+2026-06-23,paid_search,SRCH-NONBRAND,Non-Brand Search,260.95,3624,120
+2026-06-23,paid_search,SRCH-SHOPPING,Shopping Ads,139.37,14565,165
+2026-06-24,paid_social,SOC-PROSPECT,Prospecting,391.21,36550,361
+2026-06-24,paid_social,SOC-RETARGET,Retargeting,132.24,8019,141
+2026-06-24,paid_search,SRCH-BRAND,Brand Search,98.6,769,94
+2026-06-24,paid_search,SRCH-NONBRAND,Non-Brand Search,211.47,2999,107
+2026-06-24,paid_search,SRCH-SHOPPING,Shopping Ads,128.41,13281,143
+2026-06-25,paid_social,SOC-PROSPECT,Prospecting,416.75,38813,386
+2026-06-25,paid_social,SOC-RETARGET,Retargeting,143.72,8673,143
+2026-06-25,paid_search,SRCH-BRAND,Brand Search,93.38,895,104
+2026-06-25,paid_search,SRCH-NONBRAND,Non-Brand Search,217.72,2967,96
+2026-06-25,paid_search,SRCH-SHOPPING,Shopping Ads,138.24,13163,143
+2026-06-26,paid_social,SOC-PROSPECT,Prospecting,384.45,33193,347
+2026-06-26,paid_social,SOC-RETARGET,Retargeting,130.78,8383,142
+2026-06-26,paid_search,SRCH-BRAND,Brand Search,99.06,826,99
+2026-06-26,paid_search,SRCH-NONBRAND,Non-Brand Search,212.15,3186,114
+2026-06-26,paid_search,SRCH-SHOPPING,Shopping Ads,135.28,12004,134
+2026-06-27,paid_social,SOC-PROSPECT,Prospecting,353.21,32829,350
+2026-06-27,paid_social,SOC-RETARGET,Retargeting,119.82,7162,119
+2026-06-27,paid_search,SRCH-BRAND,Brand Search,89.48,911,104
+2026-06-27,paid_search,SRCH-NONBRAND,Non-Brand Search,233.81,3421,125
+2026-06-27,paid_search,SRCH-SHOPPING,Shopping Ads,128.25,11039,139
+2026-06-28,paid_social,SOC-PROSPECT,Prospecting,358.0,35914,366
+2026-06-28,paid_social,SOC-RETARGET,Retargeting,134.25,9140,135
+2026-06-28,paid_search,SRCH-BRAND,Brand Search,95.47,909,120
+2026-06-28,paid_search,SRCH-NONBRAND,Non-Brand Search,240.53,3471,114
+2026-06-28,paid_search,SRCH-SHOPPING,Shopping Ads,131.89,13589,148
+2026-06-29,paid_social,SOC-PROSPECT,Prospecting,451.51,44402,411
+2026-06-29,paid_social,SOC-RETARGET,Retargeting,141.31,11140,165
+2026-06-29,paid_search,SRCH-BRAND,Brand Search,98.0,855,115
+2026-06-29,paid_search,SRCH-NONBRAND,Non-Brand Search,236.45,3329,112
+2026-06-29,paid_search,SRCH-SHOPPING,Shopping Ads,151.42,14338,142
+2026-06-30,paid_social,SOC-PROSPECT,Prospecting,434.19,40525,413
+2026-06-30,paid_social,SOC-RETARGET,Retargeting,143.71,9521,154
+2026-06-30,paid_search,SRCH-BRAND,Brand Search,96.57,878,102
+2026-06-30,paid_search,SRCH-NONBRAND,Non-Brand Search,259.54,3684,118
+2026-06-30,paid_search,SRCH-SHOPPING,Shopping Ads,134.36,12659,134
+2026-07-01,paid_social,SOC-PROSPECT,Prospecting,332.78,32816,293
+2026-07-01,paid_social,SOC-RETARGET,Retargeting,132.7,8956,146
+2026-07-01,paid_search,SRCH-BRAND,Brand Search,75.62,770,81
+2026-07-01,paid_search,SRCH-NONBRAND,Non-Brand Search,228.83,3862,127
+2026-07-01,paid_search,SRCH-SHOPPING,Shopping Ads,124.24,13038,131
+2026-07-02,paid_social,SOC-PROSPECT,Prospecting,381.86,33112,319
+2026-07-02,paid_social,SOC-RETARGET,Retargeting,121.96,10119,151
+2026-07-02,paid_search,SRCH-BRAND,Brand Search,78.27,861,97
+2026-07-02,paid_search,SRCH-NONBRAND,Non-Brand Search,224.03,3052,104
+2026-07-02,paid_search,SRCH-SHOPPING,Shopping Ads,135.97,13131,152
+2026-07-03,paid_social,SOC-PROSPECT,Prospecting,349.77,30840,307
+2026-07-03,paid_social,SOC-RETARGET,Retargeting,114.01,6372,109
+2026-07-03,paid_search,SRCH-BRAND,Brand Search,87.61,696,83
+2026-07-03,paid_search,SRCH-NONBRAND,Non-Brand Search,226.42,3326,123
+2026-07-03,paid_search,SRCH-SHOPPING,Shopping Ads,119.85,12774,130
+2026-07-04,paid_social,SOC-PROSPECT,Prospecting,366.91,30811,313
+2026-07-04,paid_social,SOC-RETARGET,Retargeting,121.99,7607,121
+2026-07-04,paid_search,SRCH-BRAND,Brand Search,71.35,565,69
+2026-07-04,paid_search,SRCH-NONBRAND,Non-Brand Search,215.64,2451,85
+2026-07-04,paid_search,SRCH-SHOPPING,Shopping Ads,105.72,9997,100
+2026-07-05,paid_social,SOC-PROSPECT,Prospecting,356.81,35324,334
+2026-07-05,paid_social,SOC-RETARGET,Retargeting,134.6,8497,135
+2026-07-05,paid_search,SRCH-BRAND,Brand Search,78.3,664,84
+2026-07-05,paid_search,SRCH-NONBRAND,Non-Brand Search,198.36,2754,93
+2026-07-05,paid_search,SRCH-SHOPPING,Shopping Ads,119.51,10434,116
+2026-07-06,paid_social,SOC-PROSPECT,Prospecting,409.2,36272,370
+2026-07-06,paid_social,SOC-RETARGET,Retargeting,141.36,9715,151
+2026-07-06,paid_search,SRCH-BRAND,Brand Search,117.41,978,128
+2026-07-06,paid_search,SRCH-NONBRAND,Non-Brand Search,239.2,3350,114
+2026-07-06,paid_search,SRCH-SHOPPING,Shopping Ads,131.48,10127,112
+2026-07-07,paid_social,SOC-PROSPECT,Prospecting,424.02,39322,374
+2026-07-07,paid_social,SOC-RETARGET,Retargeting,144.89,8798,144
+2026-07-07,paid_search,SRCH-BRAND,Brand Search,83.28,811,96
+2026-07-07,paid_search,SRCH-NONBRAND,Non-Brand Search,251.8,3331,122
+2026-07-07,paid_search,SRCH-SHOPPING,Shopping Ads,139.69,13450,133
+2026-07-08,paid_social,SOC-PROSPECT,Prospecting,416.5,33953,359
+2026-07-08,paid_social,SOC-RETARGET,Retargeting,135.2,8208,129
+2026-07-08,paid_search,SRCH-BRAND,Brand Search,90.37,785,94
+2026-07-08,paid_search,SRCH-NONBRAND,Non-Brand Search,203.88,3303,110
+2026-07-08,paid_search,SRCH-SHOPPING,Shopping Ads,133.84,11829,127
+2026-07-09,paid_social,SOC-PROSPECT,Prospecting,439.91,42815,398
+2026-07-09,paid_social,SOC-RETARGET,Retargeting,132.79,8242,129
+2026-07-09,paid_search,SRCH-BRAND,Brand Search,96.06,898,101
+2026-07-09,paid_search,SRCH-NONBRAND,Non-Brand Search,252.91,3360,107
+2026-07-09,paid_search,SRCH-SHOPPING,Shopping Ads,151.42,13660,130
+2026-07-10,paid_social,SOC-PROSPECT,Prospecting,435.46,41812,419
+2026-07-10,paid_social,SOC-RETARGET,Retargeting,125.16,8218,127
+2026-07-10,paid_search,SRCH-BRAND,Brand Search,95.76,989,117
+2026-07-10,paid_search,SRCH-NONBRAND,Non-Brand Search,216.36,3148,99
+2026-07-10,paid_search,SRCH-SHOPPING,Shopping Ads,120.53,10751,130
+2026-07-11,paid_social,SOC-PROSPECT,Prospecting,337.57,30353,314
+2026-07-11,paid_social,SOC-RETARGET,Retargeting,133.32,8595,133
+2026-07-11,paid_search,SRCH-BRAND,Brand Search,89.06,932,106
+2026-07-11,paid_search,SRCH-NONBRAND,Non-Brand Search,207.03,2763,100
+2026-07-11,paid_search,SRCH-SHOPPING,Shopping Ads,108.18,8790,107
+2026-07-12,paid_social,SOC-PROSPECT,Prospecting,412.68,40544,380
+2026-07-12,paid_social,SOC-RETARGET,Retargeting,132.31,6683,119
+2026-07-12,paid_search,SRCH-BRAND,Brand Search,90.36,784,89
+2026-07-12,paid_search,SRCH-NONBRAND,Non-Brand Search,213.52,2818,105
+2026-07-12,paid_search,SRCH-SHOPPING,Shopping Ads,122.87,10868,130
+2026-07-13,paid_social,SOC-PROSPECT,Prospecting,473.92,43613,443
+2026-07-13,paid_social,SOC-RETARGET,Retargeting,152.4,9855,146
+2026-07-13,paid_search,SRCH-BRAND,Brand Search,99.28,1036,123
+2026-07-13,paid_search,SRCH-NONBRAND,Non-Brand Search,233.4,2617,85
+2026-07-13,paid_search,SRCH-SHOPPING,Shopping Ads,134.42,11472,135
+2026-07-14,paid_social,SOC-PROSPECT,Prospecting,385.91,36190,356
+2026-07-14,paid_social,SOC-RETARGET,Retargeting,137.75,8345,141
+2026-07-14,paid_search,SRCH-BRAND,Brand Search,106.0,1147,130
+2026-07-14,paid_search,SRCH-NONBRAND,Non-Brand Search,225.47,2861,106
+2026-07-14,paid_search,SRCH-SHOPPING,Shopping Ads,129.25,12084,135
+2026-07-15,paid_social,SOC-PROSPECT,Prospecting,449.28,44113,444
+2026-07-15,paid_social,SOC-RETARGET,Retargeting,129.71,7488,127
+2026-07-15,paid_search,SRCH-BRAND,Brand Search,97.51,809,106
+2026-07-15,paid_search,SRCH-NONBRAND,Non-Brand Search,225.25,2311,87
+2026-07-15,paid_search,SRCH-SHOPPING,Shopping Ads,129.04,12883,147
+2026-07-16,paid_social,SOC-PROSPECT,Prospecting,422.68,37683,386
+2026-07-16,paid_social,SOC-RETARGET,Retargeting,137.85,7208,110
+2026-07-16,paid_search,SRCH-BRAND,Brand Search,81.1,778,91
+2026-07-16,paid_search,SRCH-NONBRAND,Non-Brand Search,224.93,2764,104
+2026-07-16,paid_search,SRCH-SHOPPING,Shopping Ads,143.94,15210,145
+2026-07-17,paid_social,SOC-PROSPECT,Prospecting,379.58,32006,341
+2026-07-17,paid_social,SOC-RETARGET,Retargeting,119.46,8454,128
+2026-07-17,paid_search,SRCH-BRAND,Brand Search,83.74,808,95
+2026-07-17,paid_search,SRCH-NONBRAND,Non-Brand Search,201.46,2629,86
+2026-07-17,paid_search,SRCH-SHOPPING,Shopping Ads,126.84,13269,132
+2026-07-18,paid_social,SOC-PROSPECT,Prospecting,359.23,29561,306
+2026-07-18,paid_social,SOC-RETARGET,Retargeting,119.27,7568,122
+2026-07-18,paid_search,SRCH-BRAND,Brand Search,83.05,819,103
+2026-07-18,paid_search,SRCH-NONBRAND,Non-Brand Search,204.14,2832,91
+2026-07-18,paid_search,SRCH-SHOPPING,Shopping Ads,115.64,10373,107
+2026-07-19,paid_social,SOC-PROSPECT,Prospecting,370.17,34631,337
+2026-07-19,paid_social,SOC-RETARGET,Retargeting,141.07,7966,128
+2026-07-19,paid_search,SRCH-BRAND,Brand Search,86.58,626,81
+2026-07-19,paid_search,SRCH-NONBRAND,Non-Brand Search,192.68,2935,95
+2026-07-19,paid_search,SRCH-SHOPPING,Shopping Ads,123.23,12917,153
+2026-07-20,paid_social,SOC-PROSPECT,Prospecting,437.18,37962,405
+2026-07-20,paid_social,SOC-RETARGET,Retargeting,159.3,10633,166
+2026-07-20,paid_search,SRCH-BRAND,Brand Search,97.09,946,113
+2026-07-20,paid_search,SRCH-NONBRAND,Non-Brand Search,231.2,4166,127
+2026-07-20,paid_search,SRCH-SHOPPING,Shopping Ads,144.68,12660,137
+2026-07-21,paid_social,SOC-PROSPECT,Prospecting,399.08,40077,376
+2026-07-21,paid_social,SOC-RETARGET,Retargeting,146.07,8861,146
+2026-07-21,paid_search,SRCH-BRAND,Brand Search,104.75,893,105
+2026-07-21,paid_search,SRCH-NONBRAND,Non-Brand Search,227.03,3083,105
+2026-07-21,paid_search,SRCH-SHOPPING,Shopping Ads,139.43,12064,144
+2026-07-22,paid_social,SOC-PROSPECT,Prospecting,384.48,32322,327
+2026-07-22,paid_social,SOC-RETARGET,Retargeting,128.67,8767,126
+2026-07-22,paid_search,SRCH-BRAND,Brand Search,101.72,1014,121
+2026-07-22,paid_search,SRCH-NONBRAND,Non-Brand Search,202.56,3232,110
+2026-07-22,paid_search,SRCH-SHOPPING,Shopping Ads,137.45,14288,154
+2026-07-23,paid_social,SOC-PROSPECT,Prospecting,377.64,29712,325
+2026-07-23,paid_social,SOC-RETARGET,Retargeting,129.79,8580,134
+2026-07-23,paid_search,SRCH-BRAND,Brand Search,95.51,830,100
+2026-07-23,paid_search,SRCH-NONBRAND,Non-Brand Search,224.97,3402,121
+2026-07-23,paid_search,SRCH-SHOPPING,Shopping Ads,130.65,13658,151
+2026-07-24,paid_social,SOC-PROSPECT,Prospecting,349.89,39194,351
+2026-07-24,paid_social,SOC-RETARGET,Retargeting,118.2,7579,121
+2026-07-24,paid_search,SRCH-BRAND,Brand Search,77.05,712,92
+2026-07-24,paid_search,SRCH-NONBRAND,Non-Brand Search,221.57,3281,101
+2026-07-24,paid_search,SRCH-SHOPPING,Shopping Ads,135.04,11724,135
+2026-07-25,paid_social,SOC-PROSPECT,Prospecting,350.02,36166,336
+2026-07-25,paid_social,SOC-RETARGET,Retargeting,118.4,6063,96
+2026-07-25,paid_search,SRCH-BRAND,Brand Search,80.56,776,98
+2026-07-25,paid_search,SRCH-NONBRAND,Non-Brand Search,212.28,3110,107
+2026-07-25,paid_search,SRCH-SHOPPING,Shopping Ads,114.34,13389,141
+2026-07-26,paid_social,SOC-PROSPECT,Prospecting,365.74,35893,348
+2026-07-26,paid_social,SOC-RETARGET,Retargeting,139.1,8288,136
+2026-07-26,paid_search,SRCH-BRAND,Brand Search,103.67,1104,127
+2026-07-26,paid_search,SRCH-NONBRAND,Non-Brand Search,202.87,2458,91
+2026-07-26,paid_search,SRCH-SHOPPING,Shopping Ads,125.61,12042,134
+2026-07-27,paid_social,SOC-PROSPECT,Prospecting,414.08,35418,337
+2026-07-27,paid_social,SOC-RETARGET,Retargeting,131.26,8000,117
+2026-07-27,paid_search,SRCH-BRAND,Brand Search,99.54,965,117
+2026-07-27,paid_search,SRCH-NONBRAND,Non-Brand Search,275.2,3816,127
+2026-07-27,paid_search,SRCH-SHOPPING,Shopping Ads,128.68,13112,139
+2026-07-28,paid_social,SOC-PROSPECT,Prospecting,406.88,44579,369
+2026-07-28,paid_social,SOC-RETARGET,Retargeting,134.37,8541,134
+2026-07-28,paid_search,SRCH-BRAND,Brand Search,89.74,898,109
+2026-07-28,paid_search,SRCH-NONBRAND,Non-Brand Search,266.41,2921,101
+2026-07-28,paid_search,SRCH-SHOPPING,Shopping Ads,146.67,15813,166
+2026-07-29,paid_social,SOC-PROSPECT,Prospecting,403.7,37034,372
+2026-07-29,paid_social,SOC-RETARGET,Retargeting,139.21,8991,151
+2026-07-29,paid_search,SRCH-BRAND,Brand Search,92.62,797,103
+2026-07-29,paid_search,SRCH-NONBRAND,Non-Brand Search,216.34,3518,106
+2026-07-29,paid_search,SRCH-SHOPPING,Shopping Ads,135.56,13486,141
+2026-07-30,paid_social,SOC-PROSPECT,Prospecting,423.02,38931,401
+2026-07-30,paid_social,SOC-RETARGET,Retargeting,133.93,7527,113
+2026-07-30,paid_search,SRCH-BRAND,Brand Search,85.61,820,98
+2026-07-30,paid_search,SRCH-NONBRAND,Non-Brand Search,218.72,2657,92
+2026-07-30,paid_search,SRCH-SHOPPING,Shopping Ads,118.87,11023,108
+2026-07-31,paid_social,SOC-PROSPECT,Prospecting,384.05,33036,341
+2026-07-31,paid_social,SOC-RETARGET,Retargeting,113.9,6973,107
+2026-07-31,paid_search,SRCH-BRAND,Brand Search,81.43,744,88
+2026-07-31,paid_search,SRCH-NONBRAND,Non-Brand Search,215.54,2799,98
+2026-07-31,paid_search,SRCH-SHOPPING,Shopping Ads,127.36,9835,122
+2026-08-01,paid_social,SOC-PROSPECT,Prospecting,375.24,34456,343
+2026-08-01,paid_social,SOC-RETARGET,Retargeting,133.08,10351,160
+2026-08-01,paid_search,SRCH-BRAND,Brand Search,80.79,647,89
+2026-08-01,paid_search,SRCH-NONBRAND,Non-Brand Search,225.91,3175,108
+2026-08-01,paid_search,SRCH-SHOPPING,Shopping Ads,124.4,11223,117
+2026-08-02,paid_social,SOC-PROSPECT,Prospecting,381.28,30333,314
+2026-08-02,paid_social,SOC-RETARGET,Retargeting,139.1,9558,146
+2026-08-02,paid_search,SRCH-BRAND,Brand Search,103.81,934,116
+2026-08-02,paid_search,SRCH-NONBRAND,Non-Brand Search,230.18,3011,105
+2026-08-02,paid_search,SRCH-SHOPPING,Shopping Ads,138.42,13783,146
+2026-08-03,paid_social,SOC-PROSPECT,Prospecting,460.92,40735,396
+2026-08-03,paid_social,SOC-RETARGET,Retargeting,159.71,10981,170
+2026-08-03,paid_search,SRCH-BRAND,Brand Search,103.88,1007,116
+2026-08-03,paid_search,SRCH-NONBRAND,Non-Brand Search,237.7,3009,110
+2026-08-03,paid_search,SRCH-SHOPPING,Shopping Ads,126.27,11757,133
+2026-08-04,paid_social,SOC-PROSPECT,Prospecting,466.42,46711,425
+2026-08-04,paid_social,SOC-RETARGET,Retargeting,134.37,8916,138
+2026-08-04,paid_search,SRCH-BRAND,Brand Search,90.12,770,93
+2026-08-04,paid_search,SRCH-NONBRAND,Non-Brand Search,268.56,3762,134
+2026-08-04,paid_search,SRCH-SHOPPING,Shopping Ads,142.55,12847,147
+2026-08-05,paid_social,SOC-PROSPECT,Prospecting,428.1,42461,421
+2026-08-05,paid_social,SOC-RETARGET,Retargeting,138.55,7507,121
+2026-08-05,paid_search,SRCH-BRAND,Brand Search,102.17,966,113
+2026-08-05,paid_search,SRCH-NONBRAND,Non-Brand Search,213.9,3540,115
+2026-08-05,paid_search,SRCH-SHOPPING,Shopping Ads,134.09,11830,148
+2026-08-06,paid_social,SOC-PROSPECT,Prospecting,377.92,29643,318
+2026-08-06,paid_social,SOC-RETARGET,Retargeting,135.74,7230,120
+2026-08-06,paid_search,SRCH-BRAND,Brand Search,90.45,887,113
+2026-08-06,paid_search,SRCH-NONBRAND,Non-Brand Search,238.17,3121,104
+2026-08-06,paid_search,SRCH-SHOPPING,Shopping Ads,150.17,12856,155
+2026-08-07,paid_social,SOC-PROSPECT,Prospecting,387.96,33888,340
+2026-08-07,paid_social,SOC-RETARGET,Retargeting,137.29,7284,122
+2026-08-07,paid_search,SRCH-BRAND,Brand Search,89.37,844,102
+2026-08-07,paid_search,SRCH-NONBRAND,Non-Brand Search,255.02,3966,129
+2026-08-07,paid_search,SRCH-SHOPPING,Shopping Ads,140.6,14960,158
+2026-08-08,paid_social,SOC-PROSPECT,Prospecting,333.81,27758,277
+2026-08-08,paid_social,SOC-RETARGET,Retargeting,102.47,6794,107
+2026-08-08,paid_search,SRCH-BRAND,Brand Search,88.08,621,82
+2026-08-08,paid_search,SRCH-NONBRAND,Non-Brand Search,193.63,3150,100
+2026-08-08,paid_search,SRCH-SHOPPING,Shopping Ads,113.34,7964,92
+2026-08-09,paid_social,SOC-PROSPECT,Prospecting,433.91,39117,411
+2026-08-09,paid_social,SOC-RETARGET,Retargeting,116.19,8094,130
+2026-08-09,paid_search,SRCH-BRAND,Brand Search,97.02,909,111
+2026-08-09,paid_search,SRCH-NONBRAND,Non-Brand Search,221.19,2622,95
+2026-08-09,paid_search,SRCH-SHOPPING,Shopping Ads,135.11,11411,126
+2026-08-10,paid_social,SOC-PROSPECT,Prospecting,405.01,32289,331
+2026-08-10,paid_social,SOC-RETARGET,Retargeting,156.51,9726,152
+2026-08-10,paid_search,SRCH-BRAND,Brand Search,98.97,1008,121
+2026-08-10,paid_search,SRCH-NONBRAND,Non-Brand Search,254.56,3701,124
+2026-08-10,paid_search,SRCH-SHOPPING,Shopping Ads,135.57,11867,140
+2026-08-11,paid_social,SOC-PROSPECT,Prospecting,433.33,45097,404
+2026-08-11,paid_social,SOC-RETARGET,Retargeting,151.9,11616,154
+2026-08-11,paid_search,SRCH-BRAND,Brand Search,99.52,992,117
+2026-08-11,paid_search,SRCH-NONBRAND,Non-Brand Search,276.1,3771,120
+2026-08-11,paid_search,SRCH-SHOPPING,Shopping Ads,120.2,10862,127
+2026-08-12,paid_social,SOC-PROSPECT,Prospecting,374.26,33944,356
+2026-08-12,paid_social,SOC-RETARGET,Retargeting,148.11,8373,140
+2026-08-12,paid_search,SRCH-BRAND,Brand Search,94.6,913,105
+2026-08-12,paid_search,SRCH-NONBRAND,Non-Brand Search,269.31,3163,103
+2026-08-12,paid_search,SRCH-SHOPPING,Shopping Ads,127.31,12645,155
+2026-08-13,paid_social,SOC-PROSPECT,Prospecting,373.52,33890,336
+2026-08-13,paid_social,SOC-RETARGET,Retargeting,140.24,8276,131
+2026-08-13,paid_search,SRCH-BRAND,Brand Search,91.98,914,107
+2026-08-13,paid_search,SRCH-NONBRAND,Non-Brand Search,240.24,3389,116
+2026-08-13,paid_search,SRCH-SHOPPING,Shopping Ads,145.38,11325,130
+2026-08-14,paid_social,SOC-PROSPECT,Prospecting,380.89,38755,337
+2026-08-14,paid_social,SOC-RETARGET,Retargeting,141.37,7933,135
+2026-08-14,paid_search,SRCH-BRAND,Brand Search,86.57,1042,112
+2026-08-14,paid_search,SRCH-NONBRAND,Non-Brand Search,235.06,3168,115
+2026-08-14,paid_search,SRCH-SHOPPING,Shopping Ads,130.57,11510,116
+2026-08-15,paid_social,SOC-PROSPECT,Prospecting,371.39,37834,345
+2026-08-15,paid_social,SOC-RETARGET,Retargeting,122.76,8841,139
+2026-08-15,paid_search,SRCH-BRAND,Brand Search,100.05,993,122
+2026-08-15,paid_search,SRCH-NONBRAND,Non-Brand Search,205.08,2604,100
+2026-08-15,paid_search,SRCH-SHOPPING,Shopping Ads,132.77,11989,133
+2026-08-16,paid_social,SOC-PROSPECT,Prospecting,367.87,33697,343
+2026-08-16,paid_social,SOC-RETARGET,Retargeting,119.64,11650,159
+2026-08-16,paid_search,SRCH-BRAND,Brand Search,100.6,865,107
+2026-08-16,paid_search,SRCH-NONBRAND,Non-Brand Search,233.05,3339,108
+2026-08-16,paid_search,SRCH-SHOPPING,Shopping Ads,146.84,15869,188
+2026-08-17,paid_social,SOC-PROSPECT,Prospecting,478.45,44929,432
+2026-08-17,paid_social,SOC-RETARGET,Retargeting,155.34,9145,144
+2026-08-17,paid_search,SRCH-BRAND,Brand Search,109.89,1218,133
+2026-08-17,paid_search,SRCH-NONBRAND,Non-Brand Search,240.1,3672,118
+2026-08-17,paid_search,SRCH-SHOPPING,Shopping Ads,158.91,15795,183
+2026-08-18,paid_social,SOC-PROSPECT,Prospecting,499.63,42365,452
+2026-08-18,paid_social,SOC-RETARGET,Retargeting,148.2,8619,148
+2026-08-18,paid_search,SRCH-BRAND,Brand Search,107.95,1242,146
+2026-08-18,paid_search,SRCH-NONBRAND,Non-Brand Search,240.27,3309,106
+2026-08-18,paid_search,SRCH-SHOPPING,Shopping Ads,154.58,12927,143
+2026-08-19,paid_social,SOC-PROSPECT,Prospecting,414.48,32491,344
+2026-08-19,paid_social,SOC-RETARGET,Retargeting,125.23,8103,130
+2026-08-19,paid_search,SRCH-BRAND,Brand Search,90.04,920,119
+2026-08-19,paid_search,SRCH-NONBRAND,Non-Brand Search,225.38,2895,91
+2026-08-19,paid_search,SRCH-SHOPPING,Shopping Ads,135.86,12625,147
+2026-08-20,paid_social,SOC-PROSPECT,Prospecting,440.18,33964,382
+2026-08-20,paid_social,SOC-RETARGET,Retargeting,139.67,7251,122
+2026-08-20,paid_search,SRCH-BRAND,Brand Search,100.17,771,98
+2026-08-20,paid_search,SRCH-NONBRAND,Non-Brand Search,229.39,3244,114
+2026-08-20,paid_search,SRCH-SHOPPING,Shopping Ads,120.69,11825,131
+2026-08-21,paid_social,SOC-PROSPECT,Prospecting,413.22,36112,375
+2026-08-21,paid_social,SOC-RETARGET,Retargeting,148.1,10393,155
+2026-08-21,paid_search,SRCH-BRAND,Brand Search,100.45,922,105
+2026-08-21,paid_search,SRCH-NONBRAND,Non-Brand Search,220.85,3005,100
+2026-08-21,paid_search,SRCH-SHOPPING,Shopping Ads,135.22,11945,135
+2026-08-22,paid_social,SOC-PROSPECT,Prospecting,342.84,25490,278
+2026-08-22,paid_social,SOC-RETARGET,Retargeting,105.45,6162,105
+2026-08-22,paid_search,SRCH-BRAND,Brand Search,85.4,715,93
+2026-08-22,paid_search,SRCH-NONBRAND,Non-Brand Search,206.5,3520,108
+2026-08-22,paid_search,SRCH-SHOPPING,Shopping Ads,132.63,14515,165
+2026-08-23,paid_social,SOC-PROSPECT,Prospecting,346.85,28202,303
+2026-08-23,paid_social,SOC-RETARGET,Retargeting,135.38,8576,127
+2026-08-23,paid_search,SRCH-BRAND,Brand Search,96.22,706,99
+2026-08-23,paid_search,SRCH-NONBRAND,Non-Brand Search,195.23,2410,81
+2026-08-23,paid_search,SRCH-SHOPPING,Shopping Ads,133.81,14472,155
+2026-08-24,paid_social,SOC-PROSPECT,Prospecting,440.07,41043,370
+2026-08-24,paid_social,SOC-RETARGET,Retargeting,139.09,7387,112
+2026-08-24,paid_search,SRCH-BRAND,Brand Search,96.11,969,109
+2026-08-24,paid_search,SRCH-NONBRAND,Non-Brand Search,275.51,4375,143
+2026-08-24,paid_search,SRCH-SHOPPING,Shopping Ads,168.17,13853,157
+2026-08-25,paid_social,SOC-PROSPECT,Prospecting,394.27,35399,362
+2026-08-25,paid_social,SOC-RETARGET,Retargeting,163.01,8922,142
+2026-08-25,paid_search,SRCH-BRAND,Brand Search,111.91,1109,126
+2026-08-25,paid_search,SRCH-NONBRAND,Non-Brand Search,240.6,3222,105
+2026-08-25,paid_search,SRCH-SHOPPING,Shopping Ads,134.42,15352,153
+2026-08-26,paid_social,SOC-PROSPECT,Prospecting,457.48,39719,407
+2026-08-26,paid_social,SOC-RETARGET,Retargeting,123.18,7259,132
+2026-08-26,paid_search,SRCH-BRAND,Brand Search,92.61,846,97
+2026-08-26,paid_search,SRCH-NONBRAND,Non-Brand Search,230.88,3922,128
+2026-08-26,paid_search,SRCH-SHOPPING,Shopping Ads,141.77,12861,152
+2026-08-27,paid_social,SOC-PROSPECT,Prospecting,440.41,37530,387
+2026-08-27,paid_social,SOC-RETARGET,Retargeting,129.1,6619,122
+2026-08-27,paid_search,SRCH-BRAND,Brand Search,103.01,913,119
+2026-08-27,paid_search,SRCH-NONBRAND,Non-Brand Search,242.18,3309,124
+2026-08-27,paid_search,SRCH-SHOPPING,Shopping Ads,159.47,17796,190
+2026-08-28,paid_social,SOC-PROSPECT,Prospecting,441.9,36941,399
+2026-08-28,paid_social,SOC-RETARGET,Retargeting,118.66,9160,128
+2026-08-28,paid_search,SRCH-BRAND,Brand Search,96.89,806,105
+2026-08-28,paid_search,SRCH-NONBRAND,Non-Brand Search,242.2,2729,100
+2026-08-28,paid_search,SRCH-SHOPPING,Shopping Ads,159.67,12888,150
+2026-08-29,paid_social,SOC-PROSPECT,Prospecting,394.8,38776,368
+2026-08-29,paid_social,SOC-RETARGET,Retargeting,116.31,8039,134
+2026-08-29,paid_search,SRCH-BRAND,Brand Search,94.48,791,101
+2026-08-29,paid_search,SRCH-NONBRAND,Non-Brand Search,214.37,3209,108
+2026-08-29,paid_search,SRCH-SHOPPING,Shopping Ads,123.58,10520,129
+2026-08-30,paid_social,SOC-PROSPECT,Prospecting,422.14,39268,399
+2026-08-30,paid_social,SOC-RETARGET,Retargeting,133.08,7759,129
+2026-08-30,paid_search,SRCH-BRAND,Brand Search,92.01,929,111
+2026-08-30,paid_search,SRCH-NONBRAND,Non-Brand Search,244.38,3158,112
+2026-08-30,paid_search,SRCH-SHOPPING,Shopping Ads,147.91,13467,149
+2026-08-31,paid_social,SOC-PROSPECT,Prospecting,421.45,35170,380
+2026-08-31,paid_social,SOC-RETARGET,Retargeting,143.17,7529,128
+2026-08-31,paid_search,SRCH-BRAND,Brand Search,104.88,865,109
+2026-08-31,paid_search,SRCH-NONBRAND,Non-Brand Search,254.5,3741,120
+2026-08-31,paid_search,SRCH-SHOPPING,Shopping Ads,149.72,12644,145
+2026-09-01,paid_social,SOC-PROSPECT,Prospecting,473.52,40798,409
+2026-09-01,paid_social,SOC-RETARGET,Retargeting,139.34,9276,141
+2026-09-01,paid_search,SRCH-BRAND,Brand Search,105.36,1051,121
+2026-09-01,paid_search,SRCH-NONBRAND,Non-Brand Search,284.12,3425,121
+2026-09-01,paid_search,SRCH-SHOPPING,Shopping Ads,169.51,16390,170
+2026-09-02,paid_social,SOC-PROSPECT,Prospecting,467.9,41862,432
+2026-09-02,paid_social,SOC-RETARGET,Retargeting,155.02,11278,173
+2026-09-02,paid_search,SRCH-BRAND,Brand Search,85.75,799,97
+2026-09-02,paid_search,SRCH-NONBRAND,Non-Brand Search,316.48,4363,149
+2026-09-02,paid_search,SRCH-SHOPPING,Shopping Ads,150.49,14927,174
+2026-09-03,paid_social,SOC-PROSPECT,Prospecting,426.64,34596,372
+2026-09-03,paid_social,SOC-RETARGET,Retargeting,148.19,8553,137
+2026-09-03,paid_search,SRCH-BRAND,Brand Search,110.06,867,108
+2026-09-03,paid_search,SRCH-NONBRAND,Non-Brand Search,269.63,4092,142
+2026-09-03,paid_search,SRCH-SHOPPING,Shopping Ads,150.71,14191,170
+2026-09-04,paid_social,SOC-PROSPECT,Prospecting,408.72,41815,387
+2026-09-04,paid_social,SOC-RETARGET,Retargeting,142.52,9955,157
+2026-09-04,paid_search,SRCH-BRAND,Brand Search,109.46,1006,120
+2026-09-04,paid_search,SRCH-NONBRAND,Non-Brand Search,266.69,3078,101
+2026-09-04,paid_search,SRCH-SHOPPING,Shopping Ads,154.85,14018,155
+2026-09-05,paid_social,SOC-PROSPECT,Prospecting,408.35,40978,384
+2026-09-05,paid_social,SOC-RETARGET,Retargeting,153.61,9593,153
+2026-09-05,paid_search,SRCH-BRAND,Brand Search,94.29,916,109
+2026-09-05,paid_search,SRCH-NONBRAND,Non-Brand Search,224.24,2821,100
+2026-09-05,paid_search,SRCH-SHOPPING,Shopping Ads,130.92,11283,130
+2026-09-06,paid_social,SOC-PROSPECT,Prospecting,396.24,36881,369
+2026-09-06,paid_social,SOC-RETARGET,Retargeting,139.91,9411,156
+2026-09-06,paid_search,SRCH-BRAND,Brand Search,118.68,1211,140
+2026-09-06,paid_search,SRCH-NONBRAND,Non-Brand Search,257.48,3224,128
+2026-09-06,paid_search,SRCH-SHOPPING,Shopping Ads,160.95,18075,186
+2026-09-07,paid_social,SOC-PROSPECT,Prospecting,412.88,37446,367
+2026-09-07,paid_social,SOC-RETARGET,Retargeting,171.82,11544,188
+2026-09-07,paid_search,SRCH-BRAND,Brand Search,113.74,943,121
+2026-09-07,paid_search,SRCH-NONBRAND,Non-Brand Search,284.74,4344,149
+2026-09-07,paid_search,SRCH-SHOPPING,Shopping Ads,168.01,15537,181
+2026-09-08,paid_social,SOC-PROSPECT,Prospecting,455.84,52534,455
+2026-09-08,paid_social,SOC-RETARGET,Retargeting,169.23,12762,188
+2026-09-08,paid_search,SRCH-BRAND,Brand Search,108.87,916,113
+2026-09-08,paid_search,SRCH-NONBRAND,Non-Brand Search,292.16,4917,160
+2026-09-08,paid_search,SRCH-SHOPPING,Shopping Ads,173.42,17408,197
+2026-09-09,paid_social,SOC-PROSPECT,Prospecting,451.65,45039,424
+2026-09-09,paid_social,SOC-RETARGET,Retargeting,143.55,8386,132
+2026-09-09,paid_search,SRCH-BRAND,Brand Search,105.83,1041,128
+2026-09-09,paid_search,SRCH-NONBRAND,Non-Brand Search,30954.0,4332,147
+2026-09-09,paid_search,SRCH-SHOPPING,Shopping Ads,153.65,18660,186
+2026-09-10,paid_social,SOC-PROSPECT,Prospecting,437.28,42741,416
+2026-09-10,paid_social,SOC-RETARGET,Retargeting,136.14,9032,144
+2026-09-10,paid_search,SRCH-BRAND,Brand Search,107.99,958,115
+2026-09-10,paid_search,SRCH-NONBRAND,Non-Brand Search,271.5,3798,120
+2026-09-10,paid_search,SRCH-SHOPPING,Shopping Ads,152.97,16090,157
+2026-09-11,paid_social,SOC-PROSPECT,Prospecting,477.5,46539,454
+2026-09-11,paid_social,SOC-RETARGET,Retargeting,155.9,9249,168
+2026-09-11,paid_search,SRCH-BRAND,Brand Search,103.58,922,110
+2026-09-11,paid_search,SRCH-NONBRAND,Non-Brand Search,265.3,4008,124
+2026-09-11,paid_search,SRCH-SHOPPING,Shopping Ads,147.06,15743,170
+2026-09-12,paid_social,SOC-PROSPECT,Prospecting,401.1,32311,339
+2026-09-12,paid_social,SOC-RETARGET,Retargeting,136.38,9348,151
+2026-09-12,paid_search,SRCH-BRAND,Brand Search,100.71,954,126
+2026-09-12,paid_search,SRCH-NONBRAND,Non-Brand Search,247.11,3851,126
+2026-09-12,paid_search,SRCH-SHOPPING,Shopping Ads,120.79,11876,131
+2026-09-13,paid_social,SOC-PROSPECT,Prospecting,468.88,44591,419
+2026-09-13,paid_social,SOC-RETARGET,Retargeting,162.69,9619,156
+2026-09-13,paid_search,SRCH-BRAND,Brand Search,102.54,907,117
+2026-09-13,paid_search,SRCH-NONBRAND,Non-Brand Search,262.61,3958,136
+2026-09-13,paid_search,SRCH-SHOPPING,Shopping Ads,153.14,11963,152
+2026-09-14,paid_social,SOC-PROSPECT,Prospecting,472.82,38173,403
+2026-09-14,paid_social,SOC-RETARGET,Retargeting,173.07,10386,169
+2026-09-14,paid_search,SRCH-BRAND,Brand Search,127.62,1161,131
+2026-09-14,paid_search,SRCH-NONBRAND,Non-Brand Search,275.47,3868,127
+2026-09-14,paid_search,SRCH-SHOPPING,Shopping Ads,185.48,19079,204
+2026-09-15,paid_social,SOC-PROSPECT,Prospecting,446.25,36601,413
+2026-09-15,paid_social,SOC-RETARGET,Retargeting,152.85,9880,158
+2026-09-15,paid_search,SRCH-BRAND,Brand Search,108.12,1136,136
+2026-09-15,paid_search,SRCH-NONBRAND,Non-Brand Search,285.82,3443,123
+2026-09-15,paid_search,SRCH-SHOPPING,Shopping Ads,156.78,16171,178
+2026-09-16,paid_social,SOC-PROSPECT,Prospecting,456.8,45748,427
+2026-09-16,paid_social,SOC-RETARGET,Retargeting,153.21,9999,150
+2026-09-16,paid_search,SRCH-BRAND,Brand Search,111.12,996,126
+2026-09-16,paid_search,SRCH-NONBRAND,Non-Brand Search,264.54,4021,130
+2026-09-16,paid_search,SRCH-SHOPPING,Shopping Ads,170.33,18045,186
+2026-09-17,paid_social,SOC-PROSPECT,Prospecting,452.01,35189,395
+2026-09-17,paid_social,SOC-RETARGET,Retargeting,142.0,10034,149
+2026-09-17,paid_search,SRCH-BRAND,Brand Search,98.62,782,103
+2026-09-17,paid_search,SRCH-NONBRAND,Non-Brand Search,283.42,3693,126
+2026-09-17,paid_search,SRCH-SHOPPING,Shopping Ads,161.66,16377,180
+2026-09-18,paid_social,SOC-PROSPECT,Prospecting,449.85,42348,443
+2026-09-18,paid_social,SOC-RETARGET,Retargeting,146.32,8683,140
+2026-09-18,paid_search,SRCH-BRAND,Brand Search,97.76,1020,110
+2026-09-18,paid_search,SRCH-NONBRAND,Non-Brand Search,252.9,3100,106
+2026-09-18,paid_search,SRCH-SHOPPING,Shopping Ads,154.71,15128,174
+2026-09-19,paid_social,SOC-PROSPECT,Prospecting,388.4,33474,358
+2026-09-19,paid_social,SOC-RETARGET,Retargeting,120.01,8196,131
+2026-09-19,paid_search,SRCH-BRAND,Brand Search,92.79,643,79
+2026-09-19,paid_search,SRCH-NONBRAND,Non-Brand Search,222.32,3163,104
+2026-09-19,paid_search,SRCH-SHOPPING,Shopping Ads,133.48,14005,148
+2026-09-20,paid_social,SOC-PROSPECT,Prospecting,440.53,39073,384
+2026-09-20,paid_social,SOC-RETARGET,Retargeting,149.79,10296,165
+2026-09-20,paid_search,SRCH-BRAND,Brand Search,104.49,746,94
+2026-09-20,paid_search,SRCH-NONBRAND,Non-Brand Search,239.43,3383,117
+2026-09-20,paid_search,SRCH-SHOPPING,Shopping Ads,154.72,18302,194
+2026-09-21,paid_social,SOC-PROSPECT,Prospecting,443.2,40391,397
+2026-09-21,paid_social,SOC-RETARGET,Retargeting,178.78,11644,178
+2026-09-21,paid_search,SRCH-BRAND,Brand Search,126.31,1185,140
+2026-09-21,paid_search,SRCH-NONBRAND,Non-Brand Search,257.49,3016,107
+2026-09-21,paid_search,SRCH-SHOPPING,Shopping Ads,175.45,16364,188
+2026-09-22,paid_social,SOC-PROSPECT,Prospecting,506.8,43411,432
+2026-09-22,paid_social,SOC-RETARGET,Retargeting,174.32,9746,176
+2026-09-22,paid_search,SRCH-BRAND,Brand Search,112.49,1019,123
+2026-09-22,paid_search,SRCH-NONBRAND,Non-Brand Search,269.51,3904,129
+2026-09-22,paid_search,SRCH-SHOPPING,Shopping Ads,174.95,15785,184
+2026-09-23,paid_social,SOC-PROSPECT,Prospecting,431.97,36550,368
+2026-09-23,paid_social,SOC-RETARGET,Retargeting,164.05,9596,150
+2026-09-23,paid_search,SRCH-BRAND,Brand Search,96.25,897,104
+2026-09-23,paid_search,SRCH-NONBRAND,Non-Brand Search,260.89,3921,120
+2026-09-23,paid_search,SRCH-SHOPPING,Shopping Ads,167.66,15697,175
+2026-09-24,paid_social,SOC-PROSPECT,Prospecting,427.05,39086,382
+2026-09-24,paid_social,SOC-RETARGET,Retargeting,175.67,11430,191
+2026-09-24,paid_search,SRCH-BRAND,Brand Search,113.5,999,128
+2026-09-24,paid_search,SRCH-NONBRAND,Non-Brand Search,267.13,3804,125
+2026-09-24,paid_search,SRCH-SHOPPING,Shopping Ads,154.77,15898,178
+2026-09-25,paid_social,SOC-PROSPECT,Prospecting,385.76,29766,325
+2026-09-25,paid_social,SOC-RETARGET,Retargeting,137.89,9481,152
+2026-09-25,paid_search,SRCH-BRAND,Brand Search,93.55,890,112
+2026-09-25,paid_search,SRCH-NONBRAND,Non-Brand Search,245.23,3557,127
+2026-09-25,paid_search,SRCH-SHOPPING,Shopping Ads,144.12,15610,165
+2026-09-26,paid_social,SOC-PROSPECT,Prospecting,441.18,36839,407
+2026-09-26,paid_social,SOC-RETARGET,Retargeting,147.47,7688,134
+2026-09-26,paid_search,SRCH-BRAND,Brand Search,93.61,1028,113
+2026-09-26,paid_search,SRCH-NONBRAND,Non-Brand Search,218.79,3010,106
+2026-09-26,paid_search,SRCH-SHOPPING,Shopping Ads,156.38,14001,160
+2026-09-27,paid_social,SOC-PROSPECT,Prospecting,439.32,45206,416
+2026-09-27,paid_social,SOC-RETARGET,Retargeting,158.05,9511,151
+2026-09-27,paid_search,SRCH-BRAND,Brand Search,117.18,813,106
+2026-09-27,paid_search,SRCH-NONBRAND,Non-Brand Search,259.41,4146,137
+2026-09-27,paid_search,SRCH-SHOPPING,Shopping Ads,153.14,14267,155
+2026-09-28,paid_social,SOC-PROSPECT,Prospecting,482.61,47504,440
+2026-09-28,paid_social,SOC-RETARGET,Retargeting,164.75,12091,174
+2026-09-28,paid_search,SRCH-BRAND,Brand Search,117.88,962,122
+2026-09-28,paid_search,SRCH-NONBRAND,Non-Brand Search,297.38,4719,159
+2026-09-28,paid_search,SRCH-SHOPPING,Shopping Ads,159.59,15573,165
+2026-09-29,paid_social,SOC-PROSPECT,Prospecting,460.29,40569,423
+2026-09-29,paid_social,SOC-RETARGET,Retargeting,149.73,9052,146
+2026-09-29,paid_search,SRCH-BRAND,Brand Search,110.48,1222,125
+2026-09-29,paid_search,SRCH-NONBRAND,Non-Brand Search,280.97,4245,153
+2026-09-29,paid_search,SRCH-SHOPPING,Shopping Ads,152.35,13673,143
+2026-09-30,paid_social,SOC-PROSPECT,Prospecting,488.66,50411,456
+2026-09-30,paid_social,SOC-RETARGET,Retargeting,157.74,9185,164
+2026-09-30,paid_search,SRCH-BRAND,Brand Search,111.37,944,118
+2026-09-30,paid_search,SRCH-NONBRAND,Non-Brand Search,267.7,3802,131
+2026-09-30,paid_search,SRCH-SHOPPING,Shopping Ads,157.96,17214,179
+2026-10-01,paid_social,SOC-PROSPECT,Prospecting,464.8,37237,404
+2026-10-01,paid_social,SOC-RETARGET,Retargeting,182.33,10101,163
+2026-10-01,paid_search,SRCH-BRAND,Brand Search,115.47,1182,126
+2026-10-01,paid_search,SRCH-NONBRAND,Non-Brand Search,277.65,4137,139
+2026-10-01,paid_search,SRCH-SHOPPING,Shopping Ads,172.91,17135,184
+2026-10-02,paid_social,SOC-PROSPECT,Prospecting,396.45,43482,344
+2026-10-02,paid_social,SOC-RETARGET,Retargeting,158.5,8199,146
+2026-10-02,paid_search,SRCH-BRAND,Brand Search,124.77,1154,138
+2026-10-02,paid_search,SRCH-NONBRAND,Non-Brand Search,252.08,3384,125
+2026-10-02,paid_search,SRCH-SHOPPING,Shopping Ads,172.46,15207,177
+2026-10-03,paid_social,SOC-PROSPECT,Prospecting,396.93,34917,337
+2026-10-03,paid_social,SOC-RETARGET,Retargeting,148.14,7509,129
+2026-10-03,paid_search,SRCH-BRAND,Brand Search,105.35,941,117
+2026-10-03,paid_search,SRCH-NONBRAND,Non-Brand Search,241.59,3053,116
+2026-10-03,paid_search,SRCH-SHOPPING,Shopping Ads,150.41,11905,141
+2026-10-04,paid_social,SOC-PROSPECT,Prospecting,402.18,38087,369
+2026-10-04,paid_social,SOC-RETARGET,Retargeting,164.78,9820,163
+2026-10-04,paid_search,SRCH-BRAND,Brand Search,112.08,1028,127
+2026-10-04,paid_search,SRCH-NONBRAND,Non-Brand Search,279.13,4345,132
+2026-10-04,paid_search,SRCH-SHOPPING,Shopping Ads,155.26,12876,137
+2026-10-05,paid_social,SOC-PROSPECT,Prospecting,494.33,48428,457
+2026-10-05,paid_social,SOC-RETARGET,Retargeting,176.32,11845,181
+2026-10-05,paid_search,SRCH-BRAND,Brand Search,130.35,1250,135
+2026-10-05,paid_search,SRCH-NONBRAND,Non-Brand Search,316.41,5094,160
+2026-10-05,paid_search,SRCH-SHOPPING,Shopping Ads,175.96,18221,195
+2026-10-06,paid_social,SOC-PROSPECT,Prospecting,499.31,43195,450
+2026-10-06,paid_social,SOC-RETARGET,Retargeting,181.91,11873,181
+2026-10-06,paid_search,SRCH-BRAND,Brand Search,112.05,1194,130
+2026-10-06,paid_search,SRCH-NONBRAND,Non-Brand Search,297.52,3557,132
+2026-10-06,paid_search,SRCH-SHOPPING,Shopping Ads,167.87,14405,157
+2026-10-07,paid_social,SOC-PROSPECT,Prospecting,464.47,45700,451
+2026-10-07,paid_social,SOC-RETARGET,Retargeting,159.26,10564,171
+2026-10-07,paid_search,SRCH-BRAND,Brand Search,108.02,961,125
+2026-10-07,paid_search,SRCH-NONBRAND,Non-Brand Search,285.29,3926,133
+2026-10-07,paid_search,SRCH-SHOPPING,Shopping Ads,188.83,17824,188
+2026-10-08,paid_social,SOC-PROSPECT,Prospecting,426.16,38367,380
+2026-10-08,paid_social,SOC-RETARGET,Retargeting,163.97,10639,180
+2026-10-08,paid_search,SRCH-BRAND,Brand Search,112.76,1073,131
+2026-10-08,paid_search,SRCH-NONBRAND,Non-Brand Search,273.5,3644,136
+2026-10-08,paid_search,SRCH-SHOPPING,Shopping Ads,174.33,19152,194
+2026-10-09,paid_social,SOC-PROSPECT,Prospecting,471.88,35362,390
+2026-10-09,paid_social,SOC-RETARGET,Retargeting,161.28,8871,146
+2026-10-09,paid_search,SRCH-BRAND,Brand Search,111.24,938,114
+2026-10-09,paid_search,SRCH-NONBRAND,Non-Brand Search,263.25,3601,119
+2026-10-09,paid_search,SRCH-SHOPPING,Shopping Ads,170.81,15392,157
+2026-10-10,paid_social,SOC-PROSPECT,Prospecting,386.08,33742,389
+2026-10-10,paid_social,SOC-RETARGET,Retargeting,145.6,9001,139
+2026-10-10,paid_search,SRCH-BRAND,Brand Search,87.11,838,104
+2026-10-10,paid_search,SRCH-NONBRAND,Non-Brand Search,254.32,3667,110
+2026-10-10,paid_search,SRCH-SHOPPING,Shopping Ads,159.46,15203,184
+2026-10-11,paid_social,SOC-PROSPECT,Prospecting,405.3,38297,356
+2026-10-11,paid_social,SOC-RETARGET,Retargeting,161.76,9518,151
+2026-10-11,paid_search,SRCH-BRAND,Brand Search,119.46,1117,130
+2026-10-11,paid_search,SRCH-NONBRAND,Non-Brand Search,265.53,3161,109
+2026-10-11,paid_search,SRCH-SHOPPING,Shopping Ads,151.12,15041,157
+2026-10-12,paid_social,SOC-PROSPECT,Prospecting,505.47,46308,478
+2026-10-12,paid_social,SOC-RETARGET,Retargeting,177.9,11780,188
+2026-10-12,paid_search,SRCH-BRAND,Brand Search,121.7,1252,146
+2026-10-12,paid_search,SRCH-NONBRAND,Non-Brand Search,308.21,4395,153
+2026-10-12,paid_search,SRCH-SHOPPING,Shopping Ads,166.7,16410,175
+2026-10-13,paid_social,SOC-PROSPECT,Prospecting,434.81,34867,379
+2026-10-13,paid_social,SOC-RETARGET,Retargeting,170.17,9963,165
+2026-10-13,paid_search,SRCH-BRAND,Brand Search,124.16,1125,132
+2026-10-13,paid_search,SRCH-NONBRAND,Non-Brand Search,282.74,4021,152
+2026-10-13,paid_search,SRCH-SHOPPING,Shopping Ads,177.96,15402,173
+2026-10-14,paid_social,SOC-PROSPECT,Prospecting,444.0,42422,435
+2026-10-14,paid_social,SOC-RETARGET,Retargeting,155.66,9485,153
+2026-10-14,paid_search,SRCH-BRAND,Brand Search,107.41,962,123
+2026-10-14,paid_search,SRCH-NONBRAND,Non-Brand Search,333.76,5134,175
+2026-10-14,paid_search,SRCH-SHOPPING,Shopping Ads,158.49,17742,177
+2026-10-15,paid_social,SOC-PROSPECT,Prospecting,425.84,43420,370
+2026-10-15,paid_social,SOC-RETARGET,Retargeting,176.31,11840,161
+2026-10-15,paid_search,SRCH-BRAND,Brand Search,108.47,1085,126
+2026-10-15,paid_search,SRCH-NONBRAND,Non-Brand Search,278.19,4585,138
+2026-10-15,paid_search,SRCH-SHOPPING,Shopping Ads,167.7,15571,178
+2026-10-16,paid_social,SOC-PROSPECT,Prospecting,473.24,48232,411
+2026-10-16,paid_social,SOC-RETARGET,Retargeting,159.55,9197,156
+2026-10-16,paid_search,SRCH-BRAND,Brand Search,115.0,1000,114
+2026-10-16,paid_search,SRCH-NONBRAND,Non-Brand Search,281.53,4153,132
+2026-10-16,paid_search,SRCH-SHOPPING,Shopping Ads,156.79,16555,172
+2026-10-17,paid_social,SOC-PROSPECT,Prospecting,422.71,40947,385
+2026-10-17,paid_social,SOC-RETARGET,Retargeting,159.67,9819,166
+2026-10-17,paid_search,SRCH-BRAND,Brand Search,95.35,854,111
+2026-10-17,paid_search,SRCH-NONBRAND,Non-Brand Search,248.12,3889,133
+2026-10-17,paid_search,SRCH-SHOPPING,Shopping Ads,137.34,13266,144
+2026-10-18,paid_social,SOC-PROSPECT,Prospecting,431.24,38686,373
+2026-10-18,paid_social,SOC-RETARGET,Retargeting,167.85,9001,144
+2026-10-18,paid_search,SRCH-BRAND,Brand Search,104.32,852,111
+2026-10-18,paid_search,SRCH-NONBRAND,Non-Brand Search,294.52,4149,142
+2026-10-18,paid_search,SRCH-SHOPPING,Shopping Ads,150.73,14278,155
+2026-10-19,paid_social,SOC-HOLIDAY,Holiday Gift Video,295.6,26239,229
+2026-10-19,paid_social,SOC-PROSPECT,Prospecting,533.29,49504,480
+2026-10-19,paid_social,SOC-RETARGET,Retargeting,185.07,11976,195
+2026-10-19,paid_search,SRCH-BRAND,Brand Search,114.87,1151,141
+2026-10-19,paid_search,SRCH-NONBRAND,Non-Brand Search,347.94,4332,148
+2026-10-19,paid_search,SRCH-SHOPPING,Shopping Ads,177.65,18086,202
+2026-10-20,paid_social,SOC-HOLIDAY,Holiday Gift Video,293.45,22303,212
+2026-10-20,paid_social,SOC-PROSPECT,Prospecting,482.73,49929,466
+2026-10-20,paid_social,SOC-RETARGET,Retargeting,190.66,11369,191
+2026-10-20,paid_search,SRCH-BRAND,Brand Search,122.57,1025,131
+2026-10-20,paid_search,SRCH-NONBRAND,Non-Brand Search,283.67,4001,138
+2026-10-20,paid_search,SRCH-SHOPPING,Shopping Ads,166.43,15468,175
+2026-10-21,paid_social,SOC-HOLIDAY,Holiday Gift Video,275.72,20482,168
+2026-10-21,paid_social,SOC-PROSPECT,Prospecting,442.8,40552,413
+2026-10-21,paid_social,SOC-RETARGET,Retargeting,179.43,11057,174
+2026-10-21,paid_search,SRCH-BRAND,Brand Search,114.05,1003,124
+2026-10-21,paid_search,SRCH-NONBRAND,Non-Brand Search,256.0,3360,114
+2026-10-21,paid_search,SRCH-SHOPPING,Shopping Ads,186.01,18757,198
+2026-10-22,paid_social,SOC-HOLIDAY,Holiday Gift Video,283.85,23393,212
+2026-10-22,paid_social,SOC-PROSPECT,Prospecting,474.12,39433,416
+2026-10-22,paid_social,SOC-RETARGET,Retargeting,170.03,12279,194
+2026-10-22,paid_search,SRCH-BRAND,Brand Search,103.25,832,109
+2026-10-22,paid_search,SRCH-NONBRAND,Non-Brand Search,300.09,3832,123
+2026-10-22,paid_search,SRCH-SHOPPING,Shopping Ads,170.99,15323,176
+2026-10-23,paid_social,SOC-HOLIDAY,Holiday Gift Video,262.06,17136,165
+2026-10-23,paid_social,SOC-PROSPECT,Prospecting,424.12,34232,370
+2026-10-23,paid_social,SOC-RETARGET,Retargeting,162.8,10528,164
+2026-10-23,paid_search,SRCH-BRAND,Brand Search,113.52,974,121
+2026-10-23,paid_search,SRCH-NONBRAND,Non-Brand Search,288.14,3903,143
+2026-10-23,paid_search,SRCH-SHOPPING,Shopping Ads,179.79,15892,179
+2026-10-24,paid_social,SOC-HOLIDAY,Holiday Gift Video,261.44,19972,178
+2026-10-24,paid_social,SOC-PROSPECT,Prospecting,433.74,38958,380
+2026-10-24,paid_social,SOC-RETARGET,Retargeting,162.47,10704,163
+2026-10-24,paid_search,SRCH-BRAND,Brand Search,101.9,940,116
+2026-10-24,paid_search,SRCH-NONBRAND,Non-Brand Search,256.88,3654,128
+2026-10-24,paid_search,SRCH-SHOPPING,Shopping Ads,156.27,14531,158
+2026-10-25,paid_social,SOC-HOLIDAY,Holiday Gift Video,252.83,18022,154
+2026-10-25,paid_social,SOC-PROSPECT,Prospecting,421.65,36085,378
+2026-10-25,paid_social,SOC-RETARGET,Retargeting,174.24,10151,173
+2026-10-25,paid_search,SRCH-BRAND,Brand Search,102.86,914,110
+2026-10-25,paid_search,SRCH-NONBRAND,Non-Brand Search,273.88,3338,121
+2026-10-25,paid_search,SRCH-SHOPPING,Shopping Ads,153.66,15746,167
+2026-10-26,paid_social,SOC-HOLIDAY,Holiday Gift Video,276.02,24701,226
+2026-10-26,paid_social,SOC-PROSPECT,Prospecting,460.27,39489,406
+2026-10-26,paid_social,SOC-RETARGET,Retargeting,185.9,11030,196
+2026-10-26,paid_search,SRCH-BRAND,Brand Search,138.7,1488,158
+2026-10-26,paid_search,SRCH-NONBRAND,Non-Brand Search,293.76,3875,140
+2026-10-26,paid_search,SRCH-SHOPPING,Shopping Ads,182.33,18363,208
+2026-10-27,paid_social,SOC-HOLIDAY,Holiday Gift Video,283.49,21947,200
+2026-10-27,paid_social,SOC-PROSPECT,Prospecting,455.98,43498,424
+2026-10-27,paid_social,SOC-RETARGET,Retargeting,168.63,10772,184
+2026-10-27,paid_search,SRCH-BRAND,Brand Search,112.88,1077,123
+2026-10-27,paid_search,SRCH-NONBRAND,Non-Brand Search,323.98,4273,152
+2026-10-27,paid_search,SRCH-SHOPPING,Shopping Ads,192.82,16658,194
+2026-10-28,paid_social,SOC-HOLIDAY,Holiday Gift Video,255.94,16868,161
+2026-10-28,paid_social,SOC-PROSPECT,Prospecting,486.78,44871,423
+2026-10-28,paid_social,SOC-RETARGET,Retargeting,167.84,9900,168
+2026-10-28,paid_search,SRCH-BRAND,Brand Search,114.23,1004,123
+2026-10-28,paid_search,SRCH-NONBRAND,Non-Brand Search,286.65,3848,136
+2026-10-28,paid_search,SRCH-SHOPPING,Shopping Ads,178.74,17048,193
+2026-10-29,paid_social,SOC-HOLIDAY,Holiday Gift Video,265.79,22012,182
+2026-10-29,paid_social,SOC-PROSPECT,Prospecting,408.18,34947,360
+2026-10-29,paid_social,SOC-RETARGET,Retargeting,153.4,10677,151
+2026-10-29,paid_search,SRCH-BRAND,Brand Search,122.21,1084,128
+2026-10-29,paid_search,SRCH-NONBRAND,Non-Brand Search,290.67,4414,140
+2026-10-29,paid_search,SRCH-SHOPPING,Shopping Ads,158.03,15283,169
+2026-10-30,paid_social,SOC-HOLIDAY,Holiday Gift Video,268.41,19749,173
+2026-10-30,paid_social,SOC-PROSPECT,Prospecting,450.57,40403,391
+2026-10-30,paid_social,SOC-RETARGET,Retargeting,170.92,10187,167
+2026-10-30,paid_search,SRCH-BRAND,Brand Search,118.94,1169,142
+2026-10-30,paid_search,SRCH-NONBRAND,Non-Brand Search,287.21,3911,140
+2026-10-30,paid_search,SRCH-SHOPPING,Shopping Ads,175.97,16382,182
+2026-10-31,paid_social,SOC-HOLIDAY,Holiday Gift Video,225.4,13701,132
+2026-10-31,paid_social,SOC-PROSPECT,Prospecting,380.57,36081,359
+2026-10-31,paid_social,SOC-RETARGET,Retargeting,157.65,10359,168
+2026-10-31,paid_search,SRCH-BRAND,Brand Search,104.95,810,98
+2026-10-31,paid_search,SRCH-NONBRAND,Non-Brand Search,277.79,3981,134
+2026-10-31,paid_search,SRCH-SHOPPING,Shopping Ads,166.18,17322,200
+2026-11-01,paid_social,SOC-HOLIDAY,Holiday Gift Video,255.83,22804,184
+2026-11-01,paid_social,SOC-PROSPECT,Prospecting,396.07,34011,347
+2026-11-01,paid_social,SOC-RETARGET,Retargeting,152.05,9933,143
+2026-11-01,paid_search,SRCH-BRAND,Brand Search,106.96,1008,128
+2026-11-01,paid_search,SRCH-NONBRAND,Non-Brand Search,291.42,3753,133
+2026-11-01,paid_search,SRCH-SHOPPING,Shopping Ads,150.56,14062,155
+2026-11-02,paid_social,SOC-HOLIDAY,Holiday Gift Video,287.22,22177,198
+2026-11-02,paid_social,SOC-PROSPECT,Prospecting,447.46,45845,413
+2026-11-02,paid_social,SOC-RETARGET,Retargeting,176.12,10697,170
+2026-11-02,paid_search,SRCH-BRAND,Brand Search,105.75,934,116
+2026-11-02,paid_search,SRCH-NONBRAND,Non-Brand Search,319.24,3861,141
+2026-11-02,paid_search,SRCH-SHOPPING,Shopping Ads,177.64,16501,184
+2026-11-03,paid_social,SOC-HOLIDAY,Holiday Gift Video,295.44,20846,190
+2026-11-03,paid_social,SOC-PROSPECT,Prospecting,404.01,36896,377
+2026-11-03,paid_social,SOC-RETARGET,Retargeting,154.39,9279,143
+2026-11-03,paid_search,SRCH-BRAND,Brand Search,117.46,1362,149
+2026-11-03,paid_search,SRCH-NONBRAND,Non-Brand Search,294.75,4298,153
+2026-11-03,paid_search,SRCH-SHOPPING,Shopping Ads,179.04,15108,178
+2026-11-04,paid_social,SOC-HOLIDAY,Holiday Gift Video,301.79,25038,231
+2026-11-04,paid_social,SOC-PROSPECT,Prospecting,347.39,37764,348
+2026-11-04,paid_social,SOC-RETARGET,Retargeting,172.51,12271,199
+2026-11-04,paid_search,SRCH-BRAND,Brand Search,111.78,971,119
+2026-11-04,paid_search,SRCH-NONBRAND,Non-Brand Search,247.3,2960,107
+2026-11-04,paid_search,SRCH-SHOPPING,Shopping Ads,168.4,14497,162
+2026-11-05,paid_social,SOC-HOLIDAY,Holiday Gift Video,255.23,18850,160
+2026-11-05,paid_social,SOC-PROSPECT,Prospecting,428.52,37212,400
+2026-11-05,paid_social,SOC-RETARGET,Retargeting,161.07,10366,152
+2026-11-05,paid_search,SRCH-BRAND,Brand Search,106.57,982,113
+2026-11-05,paid_search,SRCH-NONBRAND,Non-Brand Search,236.59,2742,104
+2026-11-05,paid_search,SRCH-SHOPPING,Shopping Ads,168.22,19186,192
+2026-11-06,paid_social,SOC-HOLIDAY,Holiday Gift Video,281.04,22278,187
+2026-11-06,paid_social,SOC-PROSPECT,Prospecting,377.39,34174,360
+2026-11-06,paid_social,SOC-RETARGET,Retargeting,162.09,10163,165
+2026-11-06,paid_search,SRCH-BRAND,Brand Search,103.05,1018,122
+2026-11-06,paid_search,SRCH-NONBRAND,Non-Brand Search,280.2,3752,134
+2026-11-06,paid_search,SRCH-SHOPPING,Shopping Ads,165.75,19594,179
+2026-11-07,paid_social,SOC-HOLIDAY,Holiday Gift Video,260.34,20850,194
+2026-11-07,paid_social,SOC-PROSPECT,Prospecting,327.75,28428,299
+2026-11-07,paid_social,SOC-RETARGET,Retargeting,154.98,8238,141
+2026-11-07,paid_search,SRCH-BRAND,Brand Search,101.23,925,133
+2026-11-07,paid_search,SRCH-NONBRAND,Non-Brand Search,241.46,3215,103
+2026-11-07,paid_search,SRCH-SHOPPING,Shopping Ads,130.36,12867,145
+2026-11-08,paid_social,SOC-HOLIDAY,Holiday Gift Video,268.01,21005,189
+2026-11-08,paid_social,SOC-PROSPECT,Prospecting,359.48,31617,332
+2026-11-08,paid_social,SOC-RETARGET,Retargeting,172.75,9404,158
+2026-11-08,paid_search,SRCH-BRAND,Brand Search,106.69,908,103
+2026-11-08,paid_search,SRCH-NONBRAND,Non-Brand Search,267.8,3286,115
+2026-11-08,paid_search,SRCH-SHOPPING,Shopping Ads,174.69,17456,179
+2026-11-09,paid_social,SOC-HOLIDAY,Holiday Gift Video,309.86,25700,222
+2026-11-09,paid_social,SOC-PROSPECT,Prospecting,411.92,38018,405
+2026-11-09,paid_social,SOC-RETARGET,Retargeting,167.27,10882,165
+2026-11-09,paid_search,SRCH-BRAND,Brand Search,128.99,1328,153
+2026-11-09,paid_search,SRCH-NONBRAND,Non-Brand Search,303.45,4322,150
+2026-11-09,paid_search,SRCH-SHOPPING,Shopping Ads,188.61,18004,195
+2026-11-10,paid_social,SOC-HOLIDAY,Holiday Gift Video,246.08,15461,145
+2026-11-10,paid_social,SOC-PROSPECT,Prospecting,383.25,37996,373
+2026-11-10,paid_social,SOC-RETARGET,Retargeting,193.76,12621,203
+2026-11-10,paid_search,SRCH-BRAND,Brand Search,101.79,915,111
+2026-11-10,paid_search,SRCH-NONBRAND,Non-Brand Search,321.73,4940,170
+2026-11-10,paid_search,SRCH-SHOPPING,Shopping Ads,161.46,16042,196
+2026-11-11,paid_social,SOC-HOLIDAY,Holiday Gift Video,305.04,23194,213
+2026-11-11,paid_social,SOC-PROSPECT,Prospecting,342.6,27632,289
+2026-11-11,paid_social,SOC-RETARGET,Retargeting,153.97,8725,141
+2026-11-11,paid_search,SRCH-BRAND,Brand Search,110.52,1175,136
+2026-11-11,paid_search,SRCH-NONBRAND,Non-Brand Search,250.6,3509,127
+2026-11-11,paid_search,SRCH-SHOPPING,Shopping Ads,157.68,15066,165
+2026-11-12,paid_social,SOC-HOLIDAY,Holiday Gift Video,292.56,19304,175
+2026-11-12,paid_social,SOC-PROSPECT,Prospecting,377.86,30356,311
+2026-11-12,paid_social,SOC-RETARGET,Retargeting,156.89,8637,156
+2026-11-12,paid_search,SRCH-BRAND,Brand Search,102.29,906,114
+2026-11-12,paid_search,SRCH-NONBRAND,Non-Brand Search,264.78,3926,126
+2026-11-12,paid_search,SRCH-SHOPPING,Shopping Ads,168.26,15316,164
+2026-11-13,paid_social,SOC-HOLIDAY,Holiday Gift Video,261.21,16942,157
+2026-11-13,paid_social,SOC-PROSPECT,Prospecting,396.71,35406,360
+2026-11-13,paid_social,SOC-RETARGET,Retargeting,163.82,10330,161
+2026-11-13,paid_search,SRCH-BRAND,Brand Search,108.59,1015,119
+2026-11-13,paid_search,SRCH-NONBRAND,Non-Brand Search,269.61,3779,124
+2026-11-13,paid_search,SRCH-SHOPPING,Shopping Ads,167.83,17431,194
+2026-11-14,paid_social,SOC-HOLIDAY,Holiday Gift Video,232.1,18705,162
+2026-11-14,paid_social,SOC-PROSPECT,Prospecting,347.45,30416,330
+2026-11-14,paid_social,SOC-RETARGET,Retargeting,163.19,10499,182
+2026-11-14,paid_search,SRCH-BRAND,Brand Search,85.75,781,88
+2026-11-14,paid_search,SRCH-NONBRAND,Non-Brand Search,265.04,3471,115
+2026-11-14,paid_search,SRCH-SHOPPING,Shopping Ads,136.22,15977,166
+2026-11-15,paid_social,SOC-HOLIDAY,Holiday Gift Video,252.63,18351,167
+2026-11-15,paid_social,SOC-PROSPECT,Prospecting,364.94,32707,327
+2026-11-15,paid_social,SOC-RETARGET,Retargeting,170.88,12419,198
+2026-11-15,paid_search,SRCH-BRAND,Brand Search,114.79,938,124
+2026-11-15,paid_search,SRCH-NONBRAND,Non-Brand Search,260.67,4283,130
+2026-11-15,paid_search,SRCH-SHOPPING,Shopping Ads,163.14,17426,167
+2026-11-16,paid_social,SOC-HOLIDAY,Holiday Gift Video,304.18,23171,205
+2026-11-16,paid_social,SOC-PROSPECT,Prospecting,448.93,38829,417
+2026-11-16,paid_social,SOC-RETARGET,Retargeting,180.83,10415,195
+2026-11-16,paid_search,SRCH-BRAND,Brand Search,105.05,862,98
+2026-11-16,paid_search,SRCH-NONBRAND,Non-Brand Search,318.49,4303,129
+2026-11-16,paid_search,SRCH-SHOPPING,Shopping Ads,189.43,16454,184
+2026-11-17,paid_social,SOC-HOLIDAY,Holiday Gift Video,287.18,20901,200
+2026-11-17,paid_social,SOC-PROSPECT,Prospecting,379.19,36370,368
+2026-11-17,paid_social,SOC-PROSPECT,Prospecting,379.19,36370,368
+2026-11-17,paid_social,SOC-RETARGET,Retargeting,183.02,12856,201
+2026-11-17,paid_search,SRCH-BRAND,Brand Search,114.73,1027,131
+2026-11-17,paid_search,SRCH-NONBRAND,Non-Brand Search,319.17,5181,167
+2026-11-17,paid_search,SRCH-SHOPPING,Shopping Ads,199.11,19920,225
+2026-11-18,paid_social,SOC-HOLIDAY,Holiday Gift Video,276.33,18984,163
+2026-11-18,paid_social,SOC-PROSPECT,Prospecting,357.77,33634,336
+2026-11-18,paid_social,SOC-RETARGET,Retargeting,158.28,9237,163
+2026-11-18,paid_search,SRCH-BRAND,Brand Search,99.55,805,98
+2026-11-18,paid_search,SRCH-NONBRAND,Non-Brand Search,248.49,3504,122
+2026-11-18,paid_search,SRCH-SHOPPING,Shopping Ads,161.68,15178,166
+2026-11-19,paid_social,SOC-HOLIDAY,Holiday Gift Video,258.38,17035,161
+2026-11-19,paid_social,SOC-PROSPECT,Prospecting,348.21,30694,304
+2026-11-19,paid_social,SOC-RETARGET,Retargeting,166.58,10642,165
+2026-11-19,paid_search,SRCH-BRAND,Brand Search,109.77,1303,146
+2026-11-19,paid_search,SRCH-NONBRAND,Non-Brand Search,241.86,3161,110
+2026-11-19,paid_search,SRCH-SHOPPING,Shopping Ads,164.74,16346,167
+2026-11-20,paid_social,SOC-HOLIDAY,Holiday Gift Video,354.06,27430,241
+2026-11-20,paid_social,SOC-PROSPECT,Prospecting,516.2,46052,480
+2026-11-20,paid_social,SOC-RETARGET,Retargeting,162.88,11066,177
+2026-11-20,paid_search,SRCH-BRAND,Brand Search,130.06,1106,130
+2026-11-20,paid_search,SRCH-NONBRAND,Non-Brand Search,358.2,5243,178
+2026-11-20,paid_search,SRCH-SHOPPING,Shopping Ads,204.34,20020,211
+2026-11-21,paid_social,SOC-HOLIDAY,Holiday Gift Video,304.18,25594,218
+2026-11-21,paid_social,SOC-PROSPECT,Prospecting,473.25,40071,413
+2026-11-21,paid_social,SOC-RETARGET,Retargeting,195.28,11232,181
+2026-11-21,paid_search,SRCH-BRAND,Brand Search,134.49,1225,140
+2026-11-21,paid_search,SRCH-NONBRAND,Non-Brand Search,304.3,4541,149
+2026-11-21,paid_search,SRCH-SHOPPING,Shopping Ads,167.44,17383,160
+2026-11-22,paid_social,SOC-HOLIDAY,Holiday Gift Video,358.59,26037,243
+2026-11-22,paid_social,SOC-PROSPECT,Prospecting,495.86,45142,424
+2026-11-22,paid_social,SOC-RETARGET,Retargeting,199.07,10816,182
+2026-11-22,paid_search,SRCH-BRAND,Brand Search,137.81,1316,161
+2026-11-22,paid_search,SRCH-NONBRAND,Non-Brand Search,346.12,5357,179
+2026-11-22,paid_search,SRCH-SHOPPING,Shopping Ads,238.08,24186,263
+2026-11-23,paid_social,SOC-HOLIDAY,Holiday Gift Video,364.11,27634,236
+2026-11-23,paid_social,SOC-PROSPECT,Prospecting,587.41,53552,547
+2026-11-23,paid_social,SOC-RETARGET,Retargeting,212.88,14298,237
+2026-11-23,paid_search,SRCH-BRAND,Brand Search,166.66,1296,164
+2026-11-23,paid_search,SRCH-NONBRAND,Non-Brand Search,417.61,5859,193
+2026-11-23,paid_search,SRCH-SHOPPING,Shopping Ads,243.28,22913,236
+2026-11-24,paid_social,SOC-HOLIDAY,Holiday Gift Video,398.6,32568,299
+2026-11-24,paid_social,SOC-PROSPECT,Prospecting,502.55,43145,460
+2026-11-24,paid_social,SOC-RETARGET,Retargeting,211.59,15434,234
+2026-11-24,paid_search,SRCH-BRAND,Brand Search,149.36,1270,155
+2026-11-24,paid_search,SRCH-NONBRAND,Non-Brand Search,395.91,5109,180
+2026-11-24,paid_search,SRCH-SHOPPING,Shopping Ads,191.47,19205,192
+2026-11-25,paid_social,SOC-HOLIDAY,Holiday Gift Video,297.76,23393,216
+2026-11-25,paid_social,SOC-PROSPECT,Prospecting,459.57,42529,414
+2026-11-25,paid_social,SOC-RETARGET,Retargeting,215.86,14133,215
+2026-11-25,paid_search,SRCH-BRAND,Brand Search,134.56,1152,137
+2026-11-25,paid_search,SRCH-NONBRAND,Non-Brand Search,357.36,4312,149
+2026-11-25,paid_search,SRCH-SHOPPING,Shopping Ads,216.69,19143,237
+2026-11-26,paid_social,SOC-HOLIDAY,Holiday Gift Video,282.52,24698,232
+2026-11-26,paid_social,SOC-PROSPECT,Prospecting,365.46,38958,349
+2026-11-26,paid_social,SOC-RETARGET,Retargeting,162.94,10101,157
+2026-11-26,paid_search,SRCH-BRAND,Brand Search,117.51,1027,120
+2026-11-26,paid_search,SRCH-NONBRAND,Non-Brand Search,261.35,3386,118
+2026-11-26,paid_search,SRCH-SHOPPING,Shopping Ads,181.33,14946,177
+2026-11-27,paid_social,SOC-HOLIDAY,Holiday Gift Video,652.49,52836,448
+2026-11-27,paid_social,SOC-PROSPECT,Prospecting,1117.43,94024,1000
+2026-11-27,paid_social,SOC-RETARGET,Retargeting,419.14,26526,429
+2026-11-27,paid_search,SRCH-BRAND,Brand Search,299.28,2410,326
+2026-11-27,paid_search,SRCH-NONBRAND,Non-Brand Search,635.99,8175,285
+2026-11-27,paid_search,SRCH-SHOPPING,Shopping Ads,380.26,37741,371
+2026-11-28,paid_social,SOC-HOLIDAY,Holiday Gift Video,468.32,32628,318
+2026-11-28,paid_social,SOC-PROSPECT,Prospecting,675.45,61427,604
+2026-11-28,paid_social,SOC-RETARGET,Retargeting,260.28,17810,259
+2026-11-28,paid_search,SRCH-BRAND,Brand Search,186.16,1755,191
+2026-11-28,paid_search,SRCH-NONBRAND,Non-Brand Search,375.4,4856,165
+2026-11-28,paid_search,SRCH-SHOPPING,Shopping Ads,275.93,25615,267
+2026-11-29,paid_social,SOC-HOLIDAY,Holiday Gift Video,459.55,34691,312
+2026-11-29,paid_social,SOC-PROSPECT,Prospecting,500.8,44932,456
+2026-11-29,paid_social,SOC-RETARGET,Retargeting,313.2,20316,337
+2026-11-29,paid_search,SRCH-BRAND,Brand Search,176.1,1673,200
+2026-11-29,paid_search,SRCH-NONBRAND,Non-Brand Search,513.46,6423,230
+2026-11-29,paid_search,SRCH-SHOPPING,Shopping Ads,253.19,24118,289
+2026-11-30,paid_social,SOC-HOLIDAY,Holiday Gift Video,829.37,65331,550
+2026-11-30,paid_social,SOC-PROSPECT,Prospecting,1059.12,110017,941
+2026-11-30,paid_social,SOC-RETARGET,Retargeting,482.43,34328,494
+2026-11-30,paid_search,SRCH-BRAND,Brand Search,326.7,2959,365
+2026-11-30,paid_search,SRCH-NONBRAND,Non-Brand Search,791.65,10688,366
+2026-11-30,paid_search,SRCH-SHOPPING,Shopping Ads,475.17,43550,507
